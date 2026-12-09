@@ -1,715 +1,337 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ahsan Habib Rasel | Full-Stack Software Engineer</title>
-
-    <!-- SEO Meta Tags -->
-    <meta name="description"
-        content="Senior Software Engineer specializing in scalable full-stack web & mobile apps. Expert in Flutter, Laravel, and Cloud Architecture. Turning complex problems into elegant solutions.">
-    <meta name="keywords"
-        content="Ahsan Habib Rasel, Software Engineer, Full-Stack Developer, Flutter Expert, Laravel Developer, Mobile App Development, Web Architecture, Dhaka, Bangladesh">
-    <meta name="author" content="Ahsan Habib Rasel">
-
-    <!-- Open Graph / Facebook -->
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://rasel3413.github.io/rasel-portfolio/">
-    <meta property="og:title" content="Ahsan Habib Rasel | Full-Stack Software Engineer">
-    <meta property="og:description"
-        content="Software Engineer specializing in cross-platform mobile & full-stack web apps. Flutter, Laravel, and Cloud Architecture.">
-    <meta property="og:image" content="https://rasel3413.github.io/rasel-portfolio/assets/img/my-profile-img.jpg">
-
-    <!-- Twitter -->
-    <meta property="twitter:card" content="summary_large_image">
-    <meta property="twitter:url" content="https://rasel3413.github.io/rasel-portfolio/">
-    <meta property="twitter:title" content="Ahsan Habib Rasel | Full-Stack Software Engineer">
-    <meta property="twitter:description"
-        content="Software Engineer specializing in cross-platform mobile & full-stack web apps. Flutter, Laravel, and Cloud Architecture.">
-    <meta property="twitter:image" content="https://rasel3413.github.io/rasel-portfolio/assets/img/my-profile-img.jpg">
-
-    <!-- Favicon -->
-    <link rel="icon" href="assets/img/faviconr.ico">
-    <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
-
-    <!-- Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&family=Outfit:wght@300;400;500;600;700;800&display=swap"
-        rel="stylesheet">
-
-    <!-- Libraries -->
-    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
-    <link rel="stylesheet" href="assets/vendor/bootstrap-icons/bootstrap-icons.min.css">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
-
-    <!-- Styles -->
-    <link rel="stylesheet" href="assets/css/main.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ahsan Habib Rasel | Software Engineer</title>
+  <meta name="description" content="Ahsan Habib Rasel is a software engineer at Fronture Technologies in Dhaka. He builds Laravel REST APIs and Flutter apps for restaurant and retail ERP/POS software used by 500+ restaurants.">
+  <meta name="author" content="Ahsan Habib Rasel">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://rasel3413.github.io/rasel-portfolio/">
+  <meta property="og:title" content="Ahsan Habib Rasel | Software Engineer">
+  <meta property="og:description" content="Laravel backends and Flutter apps for restaurant and retail software. 2+ years at Fronture Technologies, Dhaka.">
+  <meta property="og:image" content="https://rasel3413.github.io/rasel-portfolio/assets/img/my-profile-img.jpg">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Ahsan Habib Rasel | Software Engineer">
+  <meta name="twitter:description" content="Laravel backends and Flutter apps for restaurant and retail software. 2+ years at Fronture Technologies, Dhaka.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%235ea8ff'/%3E%3Ctext x='16' y='23' font-size='18' font-family='Arial,sans-serif' font-weight='bold' text-anchor='middle' fill='%2306101f'%3EA%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="assets/css/main.css">
 </head>
-
 <body>
-    <!-- Background Animation Container -->
-    <div id="particles-js"></div>
-
-    <!-- Floating Tech Icons Background (Managed by JS) -->
-    <div id="floating-icons-container"></div>
-
-    <!-- Custom Cursor -->
-    <div class="cursor-dot-outline"></div>
-    <div class="cursor-dot"></div>
-
-    <!-- Preloader -->
-    <div id="preloader">
-        <div class="preloader-content">
-            <div class="preloader-spinner"></div>
-            <div class="preloader-text">Initializing Core...</div>
-        </div>
+  <header class="site-header">
+    <div class="container">
+      <a href="#hero" class="brand">Ahsan<span>.dev</span></a>
+      <button class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="nav" aria-label="Open menu">☰ Menu</button>
+      <nav class="nav" id="nav" aria-label="Main">
+        <a href="#hero" class="active">Home</a>
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#work">Work</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
     </div>
+  </header>
 
-    <!-- Navigation -->
-    <nav class="navbar" id="navbar">
-        <div class="container">
-            <a href="#hero" class="navbar-brand">
-                <span class="logo-text">Ahsan<span class="text-primary">.dev</span></span>
-            </a>
+  <main>
+    <!-- Hero -->
+    <section class="hero fade-in" id="hero">
+      <div class="container">
+        <p class="eyebrow">Software Engineer — Dhaka, Bangladesh</p>
+        <h1>Ahsan Habib Rasel</h1>
+        <p class="role">Laravel backends &amp; Flutter apps for restaurant and retail software</p>
+        <p>I build the APIs and mobile apps behind RestroGreen, a restaurant ERP used by 500+ restaurants — POS, kitchen display, inventory, accounting, and payments.</p>
+        <div class="hero-cta">
+          <a href="#work" class="btn btn-primary">View my work</a>
+          <a href="mailto:rasel341313@gmail.com" class="btn btn-ghost">Email me</a>
+          <a href="assets/resume/Ahsan_Habib_Rasel_Resume.pdf" class="btn btn-ghost" download>Download resume (PDF)</a>
+        </div>
+        <ul class="hero-proof">
+          <li>2+ years at Fronture Technologies</li>
+          <li>554 commits in the main RestroGreen codebase</li>
+          <li>Apps live on Play Store and App Store</li>
+        </ul>
+        <p class="hero-contact">Reach me fastest at <a href="mailto:rasel341313@gmail.com">rasel341313@gmail.com</a> — I usually reply within a day.</p>
+      </div>
+    </section>
 
-            <ul class="navbar-nav">
-                <li><a href="#hero" class="nav-link active">Home</a></li>
-                <li><a href="#about" class="nav-link">About</a></li>
-                <li><a href="#skills" class="nav-link">Stack</a></li>
-                <li><a href="#portfolio" class="nav-link">Work</a></li>
-                <li><a href="#services" class="nav-link">Services</a></li>
-                <li><a href="#contact" class="nav-link">Contact</a></li>
+    <!-- About -->
+    <section class="section" id="about">
+      <div class="container">
+        <p class="eyebrow">About</p>
+        <h2>Software engineer, backend first</h2>
+        <div class="about-grid">
+          <div>
+            <p>I am a software engineer at <strong>Fronture Technologies Ltd.</strong> in Dhaka, working on the Quickly Services product suite since July 2024. Most of my work is the Laravel/PHP backend and REST APIs for restaurant and retail systems, plus the Flutter apps that run on top of them — POS, kitchen display, and backoffice.</p>
+            <p>I studied computer science at Jahangirnagar University (B.Sc. 2019–2024, M.Sc. 2024–2025). I also published a paper on fake-news diffusion at IEEE SPICSCON 2024. I like work where the software is used every day by real businesses — orders, payments, stock, and bills that have to be right.</p>
+            <ul class="fact-list">
+              <li><strong>Based in:</strong> Savar, Dhaka, Bangladesh (GMT+6)</li>
+              <li><strong>Work:</strong> Software Engineer — Mobile &amp; Backend, Fronture Technologies Ltd.</li>
+              <li><strong>Education:</strong> M.Sc. CSE, Jahangirnagar University — CGPA 3.50 / 4.00</li>
+              <li><strong>Also:</strong> B.Sc. CSE, Jahangirnagar University — CGPA 3.62 / 4.00</li>
+              <li><strong>Paper:</strong> “Modeling the Sharing and Diffusion of Fake News”, IEEE SPICSCON 2024</li>
             </ul>
-
-            <button class="mobile-menu-toggle" id="mobile-menu-toggle">
-                <i class="bi bi-list"></i>
-            </button>
+          </div>
+          <img class="profile-img" src="assets/img/my-profile-img.jpg" alt="Portrait of Ahsan Habib Rasel" width="640" height="639" loading="lazy">
         </div>
-    </nav>
-
-    <!-- Hero Section -->
-    <section class="hero" id="hero">
-        <div class="container">
-            <div class="hero-content" data-aos="fade-up" data-aos-duration="1000">
-                <div class="hero-badge">
-                    <span class="pulse-dot"></span> Available for New Projects
-                </div>
-                <h1 class="hero-title">
-                    Architecting the <br>
-                    <span class="gradient-text">Future of Digital</span>
-                </h1>
-                <div class="hero-subtitle-wrapper">
-                    <span class="hero-subtitle-static">Building scalable </span>
-                    <span class="hero-subtitle typed-text"></span>
-                </div>
-                <p class="hero-description" data-aos="fade-up" data-aos-delay="200">
-                    I translate complex business requirements into robust, high-performance software solutions.
-                    Specializing in cross-platform mobile architecture and scalable cloud backends.
-                </p>
-
-                <div class="hero-cta" data-aos="fade-up" data-aos-delay="400">
-                    <a href="#portfolio" class="btn btn-primary">
-                        <i class="bi bi-code-square"></i> View Case Studies
-                    </a>
-                    <a href="assets/resume/Ahsan_Habib_Rasel_Resume.pdf" download="Ahsan_Habib_Rasel_Resume.pdf"
-                        class="btn btn-secondary" target="_blank" rel="noopener">
-                        <i class="bi bi-download"></i> Download Resume
-                    </a>
-                    <a href="#contact" class="btn btn-ghost">
-                        <i class="bi bi-calendar-event"></i> Book a Call
-                    </a>
-                </div>
-
-                <div class="hero-stats" data-aos="fade-up" data-aos-delay="600">
-                    <div class="stat-item">
-                        <div class="stat-number">2+</div>
-                        <div class="stat-label">Years Exp.</div>
-                    </div>
-                    <div class="stat-item">
-                        <div class="stat-number">15+</div>
-                        <div class="stat-label">Projects Live</div>
-                    </div>
-                    <div class="stat-item">
-                        <div class="stat-number">TOP</div>
-                        <div class="stat-label">Rated Dev</div>
-                    </div>
-                    <div class="stat-item">
-                        <div class="stat-number">24/7</div>
-                        <div class="stat-label">Support</div>
-                    </div>
-                </div>
-            </div>
-        </div>
+      </div>
     </section>
 
-    <!-- About Section -->
-    <section class="about section" id="about">
-        <div class="container">
-            <div class="section-title" data-aos="fade-up">
-                <h2>Engineering Excellence</h2>
-                <p>More than just code — I build digital assets.</p>
-            </div>
-
-            <div class="about-grid">
-                <div class="about-content" data-aos="fade-right">
-                    <h3>Solving Problems with <span class="text-primary">Elegant Logic</span></h3>
-                    <p>
-                        I am currently driving technical innovation at <strong>Fronture Technologies Ltd</strong>.
-                        My journey isn't just about writing code; it's about architecting systems that scale.
-                        Graduating from <strong>Jahangirnagar University</strong> gave me the theoretical edge,
-                        but my passion for competitive programming sharpened my problem-solving reflexes.
-                    </p>
-                    <p>
-                        Whether it's optimizing a Flutter app for 60fps performance on low-end devices or
-                        designing a Laravel API that handles thousands of concurrent requests, I thrive on
-                        technical challenges.
-                    </p>
-
-                    <div class="about-cta" data-aos="fade-up" data-aos-delay="100">
-                        <a href="assets/resume/Ahsan_Habib_Rasel_Resume.pdf"
-                            download="Ahsan_Habib_Rasel_Resume.pdf" class="btn btn-primary"
-                            target="_blank" rel="noopener">
-                            <i class="bi bi-download"></i> Download Resume
-                        </a>
-                        <a href="#contact" class="btn btn-ghost">
-                            <i class="bi bi-envelope"></i> Hire Me
-                        </a>
-                    </div>
-
-                    <div class="about-highlights">
-                        <div class="highlight-item" data-tilt>
-                            <div class="icon">
-                                <i class="devicon-flutter-plain"></i>
-                            </div>
-                            <h4>Cross-Platform</h4>
-                            <p>One codebase, native performance on iOS & Android.</p>
-                        </div>
-                        <div class="highlight-item" data-tilt>
-                            <div class="icon">
-                                <i class="devicon-laravel-plain"></i>
-                            </div>
-                            <h4>Robust Backend</h4>
-                            <p>Secure, scalable, and maintainable API architectures.</p>
-                        </div>
-                        <div class="highlight-item" data-tilt>
-                            <div class="icon">
-                                <i class="bi bi-cpu"></i>
-                            </div>
-                            <h4>System Design</h4>
-                            <p>Efficient database schema and microservices planning.</p>
-                        </div>
-                        <div class="highlight-item" data-tilt>
-                            <div class="icon">
-                                <i class="bi bi-rocket-takeoff"></i>
-                            </div>
-                            <h4>Performance</h4>
-                            <p>Optimized load times and memory management.</p>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="about-image" data-aos="fade-left">
-                    <div class="image-wrapper">
-                        <img src="assets/img/my-profile-img.jpg" alt="Ahsan Habib Rasel - Software Engineer"
-                            loading="lazy">
-                        <div class="exp-badge">
-                            <span class="exp-number">2+</span>
-                            <span class="exp-text">Years<br>Experience</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
+    <!-- Experience -->
+    <section class="section" id="experience">
+      <div class="container">
+        <p class="eyebrow">Experience</p>
+        <h2>What I do at Fronture</h2>
+        <div class="job">
+          <h3>Software Engineer — Mobile &amp; Backend</h3>
+          <p class="meta">Fronture Technologies Ltd., Dhaka · July 2024 – Present</p>
+          <ul>
+            <li>Built the Laravel REST APIs and Business Portal for <strong>RestroGreen</strong>, a multi-tenant restaurant ERP used by 500+ restaurants. My APIs power the POS, kitchen display, and backoffice apps.</li>
+            <li>Built the Inventory, Accounting, CRM, and HRM modules in Laravel/PHP.</li>
+            <li>Integrated <strong>Stripe, SSLCommerz, and bank POS terminals (EBL, City Bank)</strong> with the POS for card and digital payments.</li>
+            <li>Added <strong>Bluetooth LE printing</strong> to the Android POS with the HPRT ESC SDK, and fixed <strong>Android 7.0 HTTPS login</strong> with ProviderInstaller and a bundled ISRG Root X1 certificate.</li>
+            <li>Built <strong>OneOffice CRM</strong> with Flutter and Laravel (leads, clients, tasks, invoices) — live on the Play Store and App Store.</li>
+            <li>Worked on <strong>RetailLife</strong> retail ERP and <strong>CourtSync</strong> food-court software (commissions, rent, service-charge automation).</li>
+            <li>Wrote <strong>554 commits in ROM_Web</strong>, the main RestroGreen codebase, plus 166 in Supplier Hub.</li>
+          </ul>
         </div>
+      </div>
     </section>
 
-    <!-- Skills Section -->
-    <section class="skills section" id="skills">
-        <div class="container">
-            <div class="section-title" data-aos="fade-up">
-                <h2>Tech Stack</h2>
-                <p>My arsenal of tools and technologies</p>
-            </div>
-
-            <div class="skills-grid">
-                <!-- Mobile & Frontend -->
-                <div class="skill-category" data-aos="fade-up" data-aos-delay="100">
-                    <h3 class="category-title"><i class="bi bi-phone"></i> Mobile & Frontend</h3>
-                    <div class="tech-grid">
-                        <div class="tech-item" data-tilt>
-                            <i class="devicon-flutter-plain colored"></i>
-                            <span>Flutter</span>
-                        </div>
-                        <div class="tech-item" data-tilt>
-                            <i class="devicon-dart-plain colored"></i>
-                            <span>Dart</span>
-                        </div>
-                        <div class="tech-item" data-tilt>
-                            <i class="devicon-kotlin-plain colored"></i>
-                            <span>Kotlin</span>
-                        </div>
-                        <div class="tech-item" data-tilt>
-                            <i class="devicon-react-original colored"></i>
-                            <span>React</span>
-                        </div>
-                        <div class="tech-item" data-tilt>
-                            <i class="devicon-javascript-plain colored"></i>
-                            <span>JavaScript</span>
-                        </div>
-                        <div class="tech-item" data-tilt>
-                            <i class="devicon-vuejs-plain colored"></i>
-                            <span>Vue.js</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Backend & DB -->
-                <div class="skill-category" data-aos="fade-up" data-aos-delay="200">
-                    <h3 class="category-title"><i class="bi bi-server"></i> Backend & Core</h3>
-                    <div class="tech-grid">
-                        <div class="tech-item" data-tilt>
-                            <i class="devicon-laravel-original colored"></i>
-                            <span>Laravel</span>
-                        </div>
-                        <div class="tech-item" data-tilt>
-                            <i class="devicon-php-plain colored"></i>
-                            <span>PHP</span>
-                        </div>
-                        <div class="tech-item" data-tilt>
-                            <i class="devicon-python-plain colored"></i>
-                            <span>Python</span>
-                        </div>
-                        <div class="tech-item" data-tilt>
-                            <i class="devicon-django-plain colored"></i>
-                            <span>Django</span>
-                        </div>
-                        <div class="tech-item" data-tilt>
-                            <i class="devicon-mysql-plain colored"></i>
-                            <span>MySQL</span>
-                        </div>
-                        <div class="tech-item" data-tilt>
-                            <i class="devicon-postgresql-plain colored"></i>
-                            <span>PostgreSQL</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Tools -->
-                <div class="skill-category" data-aos="fade-up" data-aos-delay="300">
-                    <h3 class="category-title"><i class="bi bi-tools"></i> Tools & DevOps</h3>
-                    <div class="tech-grid">
-                        <div class="tech-item" data-tilt>
-                            <i class="devicon-git-plain colored"></i>
-                            <span>Git</span>
-                        </div>
-                        <div class="tech-item" data-tilt>
-                            <i class="devicon-github-original"></i>
-                            <span>GitHub</span>
-                        </div>
-                        <div class="tech-item" data-tilt>
-                            <i class="devicon-docker-plain colored"></i>
-                            <span>Docker</span>
-                        </div>
-                        <div class="tech-item" data-tilt>
-                            <i class="devicon-vscode-plain colored"></i>
-                            <span>VS Code</span>
-                        </div>
-                        <div class="tech-item" data-tilt>
-                            <i class="devicon-firebase-plain colored"></i>
-                            <span>Firebase</span>
-                        </div>
-                        <div class="tech-item" data-tilt>
-                            <i class="devicon-linux-plain"></i>
-                            <span>Linux</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
+    <!-- Work -->
+    <section class="section" id="work">
+      <div class="container">
+        <p class="eyebrow">Work</p>
+        <h2>Projects</h2>
+        <p class="lead">Real work first, then personal projects. Every project below is something I built or helped build — with a link to the code or the store listing.</p>
+        <div class="filters" role="group" aria-label="Filter projects">
+          <button class="filter-btn active" data-filter="*">All</button>
+          <button class="filter-btn" data-filter="backend">Backend / Web</button>
+          <button class="filter-btn" data-filter="mobile">Mobile</button>
+          <button class="filter-btn" data-filter="personal">Personal</button>
         </div>
+        <div class="project-grid">
+          <article class="card backend mobile">
+            <img src="assets/img/restrogreen-pos.jpg" alt="RestroGreen POS app on a phone" width="685" height="1137" loading="lazy">
+            <div class="card-body">
+              <span class="card-tag">Work · Backend + Mobile</span>
+              <h3><a href="project-restrogreen.html">RestroGreen POS &amp; ERP</a></h3>
+              <p>Laravel REST APIs and Business Portal for a multi-tenant restaurant ERP. POS, kitchen display, inventory, accounting, and payments for 500+ restaurants.</p>
+              <ul class="tags"><li>Laravel</li><li>PHP</li><li>MySQL</li><li>Flutter</li></ul>
+              <div class="card-links">
+                <a href="project-restrogreen.html">Details →</a>
+                <a href="https://play.google.com/store/apps/details?id=com.quicklyservices.restaurants" target="_blank" rel="noopener">Play Store ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card mobile">
+            <img src="assets/img/oneoffice-crm.jpg" alt="OneOffice CRM app screens" width="1000" height="562" loading="lazy">
+            <div class="card-body">
+              <span class="card-tag">Work · Mobile</span>
+              <h3><a href="project-oneoffice-crm.html">OneOffice CRM</a></h3>
+              <p>Cross-platform CRM app in Flutter with a Laravel backend — leads, clients, tasks, and invoices with live sync. On the Play Store and App Store.</p>
+              <ul class="tags"><li>Flutter</li><li>Laravel</li><li>MySQL</li></ul>
+              <div class="card-links">
+                <a href="project-oneoffice-crm.html">Details →</a>
+                <a href="https://play.google.com/store/apps/details?id=com.oneoffice.crm" target="_blank" rel="noopener">Play Store ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card backend">
+            <img src="assets/img/supplier-hub.jpg" alt="Supplier Hub web app" width="1000" height="562" loading="lazy">
+            <div class="card-body">
+              <span class="card-tag">Work · Backend / Web</span>
+              <h3><a href="project-supplier-hub.html">Supplier Hub</a></h3>
+              <p>B2B supplier marketplace in Laravel — supplier onboarding, ordering, and a shared catalogue for restaurants and shops. 166 of my commits.</p>
+              <ul class="tags"><li>Laravel</li><li>PHP</li><li>MySQL</li></ul>
+              <div class="card-links"><a href="project-supplier-hub.html">Details →</a></div>
+            </div>
+          </article>
+
+          <article class="card mobile personal">
+            <img src="assets/img/repo-expo.jpeg" alt="GitHub Repository Explorer app screens" width="720" height="1600" loading="lazy">
+            <div class="card-body">
+              <span class="card-tag">Personal · Mobile</span>
+              <h3><a href="project-github-repo-explorer.html">GitHub Repository Explorer</a></h3>
+              <p>Flutter app that searches GitHub repositories, with offline caching in Hive and clean architecture.</p>
+              <ul class="tags"><li>Flutter</li><li>REST API</li><li>Hive</li></ul>
+              <div class="card-links">
+                <a href="project-github-repo-explorer.html">Details →</a>
+                <a href="https://github.com/rasel3413/GitHub-Repository-Explorer" target="_blank" rel="noopener">GitHub ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card mobile personal">
+            <img src="assets/img/ju-blood-bank.jpeg" alt="JU Blood Bank app screens" width="720" height="1600" loading="lazy">
+            <div class="card-body">
+              <span class="card-tag">Personal · Mobile</span>
+              <h3><a href="project-ju-blood-bank.html">JU Blood Bank</a></h3>
+              <p>Android app in Kotlin for finding blood donors inside the Jahangirnagar University community, with Firebase and Google Maps.</p>
+              <ul class="tags"><li>Kotlin</li><li>Android</li><li>Firebase</li></ul>
+              <div class="card-links">
+                <a href="project-ju-blood-bank.html">Details →</a>
+                <a href="https://github.com/rasel3413/JUBloodBank" target="_blank" rel="noopener">GitHub ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card backend personal">
+            <img src="assets/img/ecommerce-system.jpg" alt="E-Commerce System web app" width="1000" height="562" loading="lazy">
+            <div class="card-body">
+              <span class="card-tag">Personal · Backend / Web</span>
+              <h3><a href="project-ecommerce-system.html">E-Commerce System</a></h3>
+              <p>Online shop in Django and Python with payment integration, an admin dashboard, and CI/CD with automated tests.</p>
+              <ul class="tags"><li>Django</li><li>Python</li><li>GitHub Actions</li></ul>
+              <div class="card-links">
+                <a href="project-ecommerce-system.html">Details →</a>
+                <a href="https://github.com/moon362/E-commerce-System" target="_blank" rel="noopener">GitHub ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card backend personal">
+            <img src="assets/img/hall-seat-management.jpg" alt="Hall Seat Management web app" width="1000" height="522" loading="lazy">
+            <div class="card-body">
+              <span class="card-tag">Personal · Backend / Web</span>
+              <h3><a href="project-hall-seat.html">Hall Seat Management</a></h3>
+              <p>Django web app for university hostel management — room allocation and complaint handling for students.</p>
+              <ul class="tags"><li>Django</li><li>Python</li></ul>
+              <div class="card-links">
+                <a href="project-hall-seat.html">Details →</a>
+                <a href="https://github.com/rasel3413/hall-seat-management-" target="_blank" rel="noopener">GitHub ↗</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
     </section>
 
-    <!-- Portfolio Section -->
-    <section class="portfolio section" id="portfolio">
-        <div class="container">
-            <div class="section-title" data-aos="fade-up">
-                <h2>Featured Projects</h2>
-                <p>Showcase of my recent work in mobile and web development</p>
-            </div>
-
-            <div class="portfolio-filters" data-aos="fade-up" data-aos-delay="100">
-                <button class="filter-btn active" data-filter="*">All</button>
-                <button class="filter-btn" data-filter=".mobile">Mobile</button>
-                <button class="filter-btn" data-filter=".web">Web</button>
-                <button class="filter-btn" data-filter=".ecommerce">E-Commerce</button>
-            </div>
-
-            <div class="portfolio-grid">
-                <div class="portfolio-card mobile" data-aos="fade-up" data-aos-delay="200" data-tilt>
-                    <div class="portfolio-image">
-                        <img src="assets/img/portfolio/repo-expo.jpeg" alt="GitHub Repository Explorer" loading="lazy">
-                        <div class="portfolio-overlay">
-                            <a href="portfolio-details-github-repo-explorer.html" class="btn btn-primary">
-                                <i class="bi bi-eye"></i> View Details
-                            </a>
-                        </div>
-                    </div>
-                    <div class="portfolio-content">
-                        <span class="portfolio-category">Mobile App</span>
-                        <h3 class="portfolio-title">GitHub Repository Explorer</h3>
-                        <p class="portfolio-description">
-                            Flutter application for exploring GitHub repositories with offline support and advanced
-                            search
-                            capabilities.
-                        </p>
-                        <div class="portfolio-tech">
-                            <span class="tech-tag">Flutter</span>
-                            <span class="tech-tag">Dart</span>
-                            <span class="tech-tag">GitHub API</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="portfolio-card web" data-aos="fade-up" data-aos-delay="300" data-tilt>
-                    <div class="portfolio-image">
-                        <img src="assets/img/portfolio/hall-seat-management.jpg" alt="Hall Seat Management"
-                            loading="lazy">
-                        <div class="portfolio-overlay">
-                            <a href="portfolio-details-hall-seat.html" class="btn btn-primary">
-                                <i class="bi bi-eye"></i> View Details
-                            </a>
-                        </div>
-                    </div>
-                    <div class="portfolio-content">
-                        <span class="portfolio-category">Web App</span>
-                        <h3 class="portfolio-title">Hall Seat Management</h3>
-                        <p class="portfolio-description">
-                            Django-based web application for university hostel management with room allocation and
-                            complaint
-                            systems.
-                        </p>
-                        <div class="portfolio-tech">
-                            <span class="tech-tag">Django</span>
-                            <span class="tech-tag">Python</span>
-                            <span class="tech-tag">PostgreSQL</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="portfolio-card mobile" data-aos="fade-up" data-aos-delay="400" data-tilt>
-                    <div class="portfolio-image">
-                        <img src="assets/img/portfolio/ju-blood-bank.jpeg" alt="JU Blood Bank" loading="lazy">
-                        <div class="portfolio-overlay">
-                            <a href="portfolio-details-ju-blood-bank.html" class="btn btn-primary">
-                                <i class="bi bi-eye"></i> View Details
-                            </a>
-                        </div>
-                    </div>
-                    <div class="portfolio-content">
-                        <span class="portfolio-category">Mobile App</span>
-                        <h3 class="portfolio-title">JU Blood Bank</h3>
-                        <p class="portfolio-description">
-                            Android application for blood donation management within Jahangirnagar University community.
-                        </p>
-                        <div class="portfolio-tech">
-                            <span class="tech-tag">Kotlin</span>
-                            <span class="tech-tag">Android</span>
-                            <span class="tech-tag">Firebase</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="portfolio-card web ecommerce" data-aos="fade-up" data-aos-delay="500" data-tilt>
-                    <div class="portfolio-image">
-                        <img src="assets/img/portfolio/restrogreen-pos-swipe.jpg" alt="Restrogreen POS" loading="lazy">
-                        <div class="portfolio-overlay">
-                            <a href="portfolio-details.html" class="btn btn-primary">
-                                <i class="bi bi-eye"></i> View Details
-                            </a>
-                        </div>
-                    </div>
-                    <div class="portfolio-content">
-                        <span class="portfolio-category">POS System</span>
-                        <h3 class="portfolio-title">Restrogreen POS</h3>
-                        <p class="portfolio-description">
-                            Point of Sale system for restaurant management with order processing and inventory tracking.
-                        </p>
-                        <div class="portfolio-tech">
-                            <span class="tech-tag">Laravel</span>
-                            <span class="tech-tag">Vue.js</span>
-                            <span class="tech-tag">MySQL</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="portfolio-card ecommerce" data-aos="fade-up" data-aos-delay="600" data-tilt>
-                    <div class="portfolio-image">
-                        <img src="assets/img/portfolio/supplier-hub.jpg" alt="Supplier Hub" loading="lazy">
-                        <div class="portfolio-overlay">
-                            <a href="portfolio-details-supplier-hub.html" class="btn btn-primary">
-                                <i class="bi bi-eye"></i> View Details
-                            </a>
-                        </div>
-                    </div>
-                    <div class="portfolio-content">
-                        <span class="portfolio-category">E-Commerce</span>
-                        <h3 class="portfolio-title">Supplier Hub</h3>
-                        <p class="portfolio-description">
-                            Multi-vendor B2B e-commerce platform connecting businesses with verified suppliers —
-                            onboarding, ordering, and payments in one place.
-                        </p>
-                        <div class="portfolio-tech">
-                            <span class="tech-tag">Laravel</span>
-                            <span class="tech-tag">React</span>
-                            <span class="tech-tag">Stripe</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="portfolio-card web" data-aos="fade-up" data-aos-delay="700" data-tilt>
-                    <div class="portfolio-image">
-                        <img src="assets/img/portfolio/ecommerce-system.jpg" alt="E-Commerce System" loading="lazy">
-                        <div class="portfolio-overlay">
-                            <a href="portfolio-details-ecommerce-system.html" class="btn btn-primary">
-                                <i class="bi bi-eye"></i> View Details
-                            </a>
-                        </div>
-                    </div>
-                    <div class="portfolio-content">
-                        <span class="portfolio-category">Web App</span>
-                        <h3 class="portfolio-title">E-Commerce System</h3>
-                        <p class="portfolio-description">
-                            Full-featured online shopping platform with payment integration, admin dashboard, and
-                            CI/CD with automated testing.
-                        </p>
-                        <div class="portfolio-tech">
-                            <span class="tech-tag">Django</span>
-                            <span class="tech-tag">Python</span>
-                            <span class="tech-tag">GitHub Actions</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="portfolio-card mobile" data-aos="fade-up" data-aos-delay="800" data-tilt>
-                    <div class="portfolio-image">
-                        <img src="assets/img/portfolio/oneoffice-crm.jpg" alt="OneOffice CRM" loading="lazy">
-                        <div class="portfolio-overlay">
-                            <a href="portfolio-details-oneoffice-crm.html" class="btn btn-primary">
-                                <i class="bi bi-eye"></i> View Details
-                            </a>
-                        </div>
-                    </div>
-                    <div class="portfolio-content">
-                        <span class="portfolio-category">Mobile App</span>
-                        <h3 class="portfolio-title">OneOffice CRM</h3>
-                        <p class="portfolio-description">
-                            Cross-platform CRM app (Flutter + Laravel) for lead, client, and task management with
-                            real-time sync — live on Play Store & App Store.
-                        </p>
-                        <div class="portfolio-tech">
-                            <span class="tech-tag">Flutter</span>
-                            <span class="tech-tag">Laravel</span>
-                            <span class="tech-tag">MySQL</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
+    <!-- Skills -->
+    <section class="section" id="skills">
+      <div class="container">
+        <p class="eyebrow">Skills</p>
+        <h2>What I work with</h2>
+        <div class="skills-grid">
+          <div class="skill-group">
+            <h3>Backend</h3>
+            <ul><li>PHP</li><li>Laravel</li><li>REST API</li><li>MySQL</li><li>Python</li><li>Django</li><li>FastAPI</li></ul>
+          </div>
+          <div class="skill-group">
+            <h3>Mobile</h3>
+            <ul><li>Flutter (Dart)</li><li>Android SDK</li><li>Java</li><li>Kotlin</li><li>Bloc</li><li>Firebase</li></ul>
+          </div>
+          <div class="skill-group">
+            <h3>Tools &amp; delivery</h3>
+            <ul><li>Git</li><li>GitHub</li><li>Postman</li><li>Jira</li><li>Android Studio</li><li>Xcode</li></ul>
+          </div>
+          <div class="skill-group">
+            <h3>Integrations</h3>
+            <ul><li>Stripe</li><li>SSLCommerz</li><li>Bank POS terminals</li><li>FCM</li><li>Third-party APIs</li></ul>
+          </div>
+          <div class="skill-group">
+            <h3>How I build</h3>
+            <ul><li>Clean Architecture</li><li>MVVM</li><li>MVC</li><li>SOLID</li></ul>
+          </div>
+          <div class="skill-group">
+            <h3>Learning</h3>
+            <p>Docker, Kubernetes, and AWS — currently learning, not production skills yet.</p>
+          </div>
         </div>
+      </div>
     </section>
 
-    <!-- Services Section -->
-    <section class="services section" id="services">
-        <div class="container">
-            <div class="section-title" data-aos="fade-up">
-                <h2>Services</h2>
-                <p>What I can do for you</p>
-            </div>
-
-            <div class="services-grid">
-                <div class="service-card" data-aos="fade-up" data-aos-delay="100" data-tilt>
-                    <div class="service-icon">
-                        <i class="bi bi-phone"></i>
-                    </div>
-                    <h3 class="service-title">Mobile App Development</h3>
-                    <p class="service-description">
-                        Cross-platform mobile apps using Flutter and native Android development with Kotlin. Clean
-                        architecture
-                        and state management.
-                    </p>
-                </div>
-
-                <div class="service-card" data-aos="fade-up" data-aos-delay="200" data-tilt>
-                    <div class="service-icon">
-                        <i class="bi bi-code-slash"></i>
-                    </div>
-                    <h3 class="service-title">Full-Stack Web Development</h3>
-                    <p class="service-description">
-                        Complete web solutions using Laravel for backend and modern frontend frameworks. RESTful APIs
-                        and
-                        database design.
-                    </p>
-                </div>
-
-                <div class="service-card" data-aos="fade-up" data-aos-delay="300" data-tilt>
-                    <div class="service-icon">
-                        <i class="bi bi-cart4"></i>
-                    </div>
-                    <h3 class="service-title">E-Commerce Solutions</h3>
-                    <p class="service-description">
-                        Custom e-commerce platforms with payment integration, inventory management, and multi-vendor
-                        support.
-                    </p>
-                </div>
-
-                <div class="service-card" data-aos="fade-up" data-aos-delay="400" data-tilt>
-                    <div class="service-icon">
-                        <i class="bi bi-shop"></i>
-                    </div>
-                    <h3 class="service-title">POS & CRM Systems</h3>
-                    <p class="service-description">
-                        Restaurant management systems with POS, CRM, order processing, and inventory tracking.
-                    </p>
-                </div>
-
-                <div class="service-card" data-aos="fade-up" data-aos-delay="500" data-tilt>
-                    <div class="service-icon">
-                        <i class="bi bi-plug"></i>
-                    </div>
-                    <h3 class="service-title">API Integration</h3>
-                    <p class="service-description">
-                        Third-party API integration including GitHub API, payment gateways, and social media platforms.
-                    </p>
-                </div>
-
-                <div class="service-card" data-aos="fade-up" data-aos-delay="600" data-tilt>
-                    <div class="service-icon">
-                        <i class="bi bi-gear"></i>
-                    </div>
-                    <h3 class="service-title">Code Optimization</h3>
-                    <p class="service-description">
-                        Performance optimization, code refactoring, and implementing best practices for scalable
-                        applications.
-                    </p>
-                </div>
-            </div>
+    <!-- Education & achievements -->
+    <section class="section" id="education">
+      <div class="container">
+        <p class="eyebrow">Education</p>
+        <h2>Study &amp; recognition</h2>
+        <div class="edu">
+          <div class="edu-item">
+            <h3>M.Sc. in Computer Science &amp; Engineering</h3>
+            <p>Jahangirnagar University, Dhaka · 2024–2025 · CGPA 3.50 / 4.00</p>
+          </div>
+          <div class="edu-item">
+            <h3>B.Sc. in Computer Science &amp; Engineering</h3>
+            <p>Jahangirnagar University, Dhaka · 2019–2024 · CGPA 3.62 / 4.00</p>
+          </div>
         </div>
+        <ul class="achieve">
+          <li><strong>IEEE author:</strong> “Modeling the Sharing and Diffusion of Fake News”, IEEE SPICSCON 2024 — <a href="https://ieeexplore.ieee.org/document/10940155" target="_blank" rel="noopener">read on IEEE Xplore ↗</a></li>
+          <li><strong>ITEE Fundamental Information Technology Engineer (FE)</strong> — Bangladesh Computer Council, April 2024</li>
+          <li><strong>Competitive programming:</strong> 2000+ problems solved; Codeforces Specialist (max rating 1417); ICPC Asia Dhaka Regional 2022</li>
+        </ul>
+      </div>
     </section>
 
-    <!-- Contact Section -->
-    <section class="contact section" id="contact">
-        <div class="container">
-            <div class="section-title" data-aos="fade-up">
-                <h2>Get In Touch</h2>
-                <p>Let's discuss your next project</p>
+    <!-- Contact -->
+    <section class="section" id="contact">
+      <div class="container">
+        <p class="eyebrow">Contact</p>
+        <h2>Let's talk</h2>
+        <p class="lead">Have a role, a project, or a bug to fix? Send a message — the form below goes straight to my inbox, or email me directly.</p>
+        <div class="contact-grid">
+          <div>
+            <ul class="contact-list">
+              <li><strong>Email</strong><a href="mailto:rasel341313@gmail.com">rasel341313@gmail.com</a></li>
+              <li><strong>LinkedIn</strong><a href="https://www.linkedin.com/in/rasel3413/" target="_blank" rel="noopener">linkedin.com/in/rasel3413</a></li>
+              <li><strong>GitHub</strong><a href="https://github.com/rasel3413" target="_blank" rel="noopener">github.com/rasel3413</a></li>
+              <li><strong>Phone</strong><a href="tel:+8801879911875">+880 1879-911875</a></li>
+              <li><strong>Location</strong>Savar, Dhaka, Bangladesh (GMT+6)</li>
+            </ul>
+            <p class="contact-note">I work full-time, so I reply in the evenings (Bangladesh time) — usually within a day. For freelance work I take on bug fixes and small builds I can deliver fast.</p>
+          </div>
+          <form class="contact-form" action="https://formspree.io/f/xeoagojg" method="POST">
+            <div>
+              <label for="name">Your name</label>
+              <input type="text" id="name" name="name" autocomplete="name" required>
             </div>
-
-            <div class="contact-grid">
-                <div class="contact-info" data-aos="fade-right">
-                    <div class="contact-item">
-                        <div class="contact-icon">
-                            <i class="bi bi-geo-alt"></i>
-                        </div>
-                        <div class="contact-content">
-                            <h4>Location</h4>
-                            <p>Savar, Dhaka, Bangladesh</p>
-                        </div>
-                    </div>
-
-                    <div class="contact-item">
-                        <div class="contact-icon">
-                            <i class="bi bi-envelope"></i>
-                        </div>
-                        <div class="contact-content">
-                            <h4>Email</h4>
-                            <p>rasel341313@gmail.com</p>
-                        </div>
-                    </div>
-
-                    <div class="contact-item">
-                        <div class="contact-icon">
-                            <i class="bi bi-phone"></i>
-                        </div>
-                        <div class="contact-content">
-                            <h4>Phone</h4>
-                            <p>+880 1879 911 875</p>
-                        </div>
-                    </div>
-
-                    <div class="contact-item">
-                        <div class="contact-icon">
-                            <i class="bi bi-clock"></i>
-                        </div>
-                        <div class="contact-content">
-                            <h4>Working Hours</h4>
-                            <p>Mon - Fri: 9AM - 6PM</p>
-                        </div>
-                    </div>
-                </div>
-
-                <form class="contact-form" action="https://formspree.io/f/xeoagojg" method="POST" data-aos="fade-left">
-                    <div class="form-group">
-                        <label class="form-label" for="name">Name</label>
-                        <input type="text" id="name" name="name" class="form-input" placeholder="Your Name" required>
-                    </div>
-
-                    <div class="form-group">
-                        <label class="form-label" for="email">Email</label>
-                        <input type="email" id="email" name="email" class="form-input" placeholder="Your Email"
-                            required>
-                    </div>
-
-                    <div class="form-group">
-                        <label class="form-label" for="subject">Subject</label>
-                        <input type="text" id="subject" name="subject" class="form-input" placeholder="Subject"
-                            required>
-                    </div>
-
-                    <div class="form-group">
-                        <label class="form-label" for="message">Message</label>
-                        <textarea id="message" name="message" class="form-textarea" placeholder="Your Message"
-                            required></textarea>
-                    </div>
-
-                    <button type="submit" class="btn btn-primary">
-                        <i class="bi bi-send"></i> Send Message
-                    </button>
-                </form>
+            <div>
+              <label for="email">Your email</label>
+              <input type="email" id="email" name="email" autocomplete="email" required>
             </div>
+            <div>
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" name="subject" autocomplete="off" required>
+            </div>
+            <div>
+              <label for="message">Message</label>
+              <textarea id="message" name="message" required></textarea>
+            </div>
+            <!-- Honeypot: humans leave this empty, bots fill it in. -->
+            <div class="hp" aria-hidden="true">
+              <label for="website">Website</label>
+              <input type="text" id="website" name="_gotcha" tabindex="-1" autocomplete="off">
+            </div>
+            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+            <div><button type="submit" class="btn btn-primary">Send message</button></div>
+            <p class="form-alt">Prefer email? Write to <a href="mailto:rasel341313@gmail.com">rasel341313@gmail.com</a> directly.</p>
+          </form>
         </div>
+      </div>
     </section>
+  </main>
 
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="container">
-            <div class="footer-content">
-                <p class="footer-text">
-                    © 2026 Ahsan Habib Rasel. All rights reserved.
-                </p>
-                <div class="footer-links">
-                    <a href="https://github.com/rasel3413" class="footer-link" target="_blank">
-                        <i class="bi bi-github"></i> GitHub
-                    </a>
-                    <a href="https://www.linkedin.com/in/rasel3413/" class="footer-link" target="_blank">
-                        <i class="bi bi-linkedin"></i> LinkedIn
-                    </a>
-                    <a href="mailto:rasel341313@gmail.com" class="footer-link">
-                        <i class="bi bi-envelope"></i> Email
-                    </a>
-                </div>
-            </div>
-        </div>
-    </footer>
+  <footer class="site-footer">
+    <div class="container">
+      <span>© 2026 Ahsan Habib Rasel</span>
+      <span class="spacer"></span>
+      <a href="https://github.com/rasel3413" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://www.linkedin.com/in/rasel3413/" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="mailto:rasel341313@gmail.com">Email</a>
+      <p class="privacy-note">Visits are counted anonymously — no cookies, no personal data.</p>
+    </div>
+  </footer>
 
-    <!-- Scripts -->
-    <!-- Libraries -->
-    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.7.0/vanilla-tilt.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
-
-    <!-- Custom Scripts -->
-    <script src="assets/js/main.js"></script>
+  <!-- Visitor analytics: GoatCounter — free for personal sites, no cookies, no banner.
+       INACTIVE until you activate it (see analytics.md). To activate: create a free
+       account at goatcounter.com, replace YOUR-GOATCOUNTER-CODE below with your site
+       code, and delete the comment markers around the script tag.
+  <script data-goatcounter="https://YOUR-GOATCOUNTER-CODE.goatcounter.com/count"
+          async src="https://gc.zgo.at/count.js"></script>
+  -->
+  <script src="assets/js/main.js" defer></script>
 </body>
-
 </html>
