@@ -30,7 +30,7 @@
       btn.classList.add("active");
       var f = btn.getAttribute("data-filter");
       cards.forEach(function (card) {
-        card.hidden = !(f === "*" || card.classList.contains(f));
+        card.classList.toggle("is-hidden", !(f === "*" || card.classList.contains(f)));
       });
     });
   });
@@ -50,8 +50,11 @@
     spy();
   }
 
-  /* Contact form — real submit to Formspree via fetch.
-     The old site faked this with a setTimeout and never sent anything. */
+  /* Contact form — real submit via fetch.
+     The old site faked this with a setTimeout and never sent anything.
+     Backend is now FormSubmit (no account): the first submission triggers
+     one activation email to his inbox; after he clicks it, every
+     submission lands in his Gmail. */
   var form = document.querySelector(".contact-form");
   if (form) {
     var status = document.getElementById("form-status");
@@ -61,7 +64,7 @@
       if (btn.disabled) return;
       btn.disabled = true;
       var original = btn.textContent;
-      btn.textContent = "Sending…";
+      btn.textContent = "Sending\u2026";
       status.textContent = "";
       status.className = "form-status";
       fetch(form.action, {
@@ -70,16 +73,17 @@
         headers: { "Accept": "application/json" }
       }).then(function (res) {
         if (res.ok) {
-          status.textContent = "Thanks — your message is sent. I usually reply within a day.";
+          status.textContent = "Thanks \u2014 your message is sent. I usually reply within a day.";
           status.classList.add("ok");
+          btn.textContent = "Message sent \u2713";
           form.reset();
+          setTimeout(function () { btn.disabled = false; btn.textContent = original; }, 4000);
         } else {
           throw new Error("not ok");
         }
       }).catch(function () {
         status.textContent = "Sorry, that did not send. Please email me directly at rasel341313@gmail.com.";
         status.classList.add("err");
-      }).finally(function () {
         btn.disabled = false;
         btn.textContent = original;
       });

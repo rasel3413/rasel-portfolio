@@ -143,6 +143,7 @@ h3 { font-size: 1.25rem; }
 }
 .card-links { display: flex; gap: 16px; font-size: .95rem; font-weight: 600; }
 .card[hidden] { display: none; }
+.card.is-hidden { display: none !important; }
 
 /* ---------- skills ---------- */
 .skills-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
