@@ -52,9 +52,10 @@
 
   /* Contact form — real submit via fetch.
      The old site faked this with a setTimeout and never sent anything.
-     Backend is now FormSubmit (no account): the first submission triggers
-     one activation email to his inbox; after he clicks it, every
-     submission lands in his Gmail. */
+     Backend is Formspree form xeoagojg — VERIFIED 2026-12-09 17:25: a
+     direct POST delivered the "Endpoint check" email to his Gmail.
+     (FormSubmit was tried and dropped the same day: its unactivated
+     form errored on AJAX submit and sent no activation email.) */
   var form = document.querySelector(".contact-form");
   if (form) {
     var status = document.getElementById("form-status");
