@@ -18,7 +18,7 @@
   <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
   <link rel="preload" href="assets/fonts/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
   <script>try{var __t=localStorage.getItem("theme");if(!__t){__t=window.matchMedia("(prefers-color-scheme: light)").matches?"light":"dark";}document.documentElement.setAttribute("data-theme",__t);}catch(e){document.documentElement.setAttribute("data-theme","dark");}</script>
-  <link rel="stylesheet" href="assets/css/main.css?v=12">
+  <link rel="stylesheet" href="assets/css/main.css?v=13">
 </head>
 <body>
   <header class="site-header">
@@ -334,6 +334,25 @@
           <article class="achieve-card">
             <span class="achieve-value">ITEE FE</span>
             <p>Fundamental Information Technology Engineer — Bangladesh Computer Council, April 2024</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Writing (scaffold) -->
+    <!-- data-draft="true": all posts are drafts. When a post is published, set this to "false" and add a Writing link to the nav. -->
+    <section class="section" id="writing" data-draft="true">
+      <div class="container">
+        <p class="eyebrow">Writing</p>
+        <h2>Notes from the work</h2>
+        <div class="writing-list">
+          <article class="writing-item">
+            <h3>Fixing HTTPS login on Android 7.0 <span class="draft-badge">Draft</span></h3>
+            <p>Login over HTTPS failed on Android 7.0 devices in the RestroGreen POS. I fixed it with ProviderInstaller and a bundled ISRG Root X1 certificate.</p>
+          </article>
+          <article class="writing-item">
+            <h3>Integrating bank POS terminals with a Laravel + Flutter POS <span class="draft-badge">Draft</span></h3>
+            <p>The RestroGreen POS takes card and digital payments through Stripe, SSLCommerz, and bank POS terminals (EBL, City Bank).</p>
           </article>
         </div>
       </div>
