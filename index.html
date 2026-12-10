@@ -18,7 +18,7 @@
   <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
   <link rel="preload" href="assets/fonts/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
   <script>try{var __t=localStorage.getItem("theme");if(!__t){__t=window.matchMedia("(prefers-color-scheme: light)").matches?"light":"dark";}document.documentElement.setAttribute("data-theme",__t);}catch(e){document.documentElement.setAttribute("data-theme","dark");}</script>
-  <link rel="stylesheet" href="assets/css/main.css?v=7">
+  <link rel="stylesheet" href="assets/css/main.css?v=8">
 </head>
 <body>
   <header class="site-header">
@@ -95,15 +95,39 @@
         <div class="job">
           <h3>Software Engineer — Mobile &amp; Backend</h3>
           <p class="meta">Fronture Technologies Ltd., Dhaka · July 2024 – Present</p>
-          <ul>
-            <li>Built the Laravel REST APIs and Business Portal for <strong>RestroGreen</strong>, a multi-tenant restaurant ERP used by 500+ restaurants. My APIs power the POS, kitchen display, and backoffice apps.</li>
-            <li>Built the Inventory, Accounting, CRM, and HRM modules in Laravel/PHP.</li>
-            <li>Integrated <strong>Stripe, SSLCommerz, and bank POS terminals (EBL, City Bank)</strong> with the POS for card and digital payments.</li>
-            <li>Added <strong>Bluetooth LE printing</strong> to the Android POS with the HPRT ESC SDK, and fixed <strong>Android 7.0 HTTPS login</strong> with ProviderInstaller and a bundled ISRG Root X1 certificate.</li>
-            <li>Built <strong>OneOffice CRM</strong> with Flutter and Laravel (leads, clients, tasks, invoices) — live on the Play Store and App Store.</li>
-            <li>Worked on <strong>RetailLife</strong> retail ERP and <strong>CourtSync</strong> food-court software (commissions, rent, service-charge automation).</li>
-            <li>Wrote <strong>554 commits in ROM_Web</strong>, the main RestroGreen codebase, plus 166 in Supplier Hub.</li>
-          </ul>
+          <div class="timeline">
+            <div class="tl-item">
+              <h4>RestroGreen ERP</h4>
+              <ul>
+                <!-- TODO(Rasel): add real number — orders/day the POS handles -->
+                <li>Built the <strong>Laravel</strong> REST APIs and Business Portal for <strong>RestroGreen</strong>, a multi-tenant restaurant ERP used by 500+ restaurants. My APIs power the POS, kitchen display, and backoffice apps.</li>
+                <li>Built the Inventory, Accounting, CRM, and HRM modules in <strong>Laravel/PHP</strong>.</li>
+              </ul>
+            </div>
+            <div class="tl-item">
+              <h4>Payments &amp; hardware</h4>
+              <ul>
+                <!-- TODO(Rasel): add real number — payment volume or transactions/day through the POS -->
+                <li>Integrated <strong>Stripe, SSLCommerz, and bank POS terminals (EBL, City Bank)</strong> with the POS for card and digital payments.</li>
+                <li>Added <strong>Bluetooth LE printing</strong> to the Android POS with the <strong>HPRT ESC SDK</strong>, and fixed <strong>Android 7.0 HTTPS login</strong> with ProviderInstaller and a bundled ISRG Root X1 certificate.</li>
+              </ul>
+            </div>
+            <div class="tl-item">
+              <h4>Mobile apps</h4>
+              <ul>
+                <!-- TODO(Rasel): add real number — OneOffice downloads or active users, if known -->
+                <li>Built <strong>OneOffice CRM</strong> with <strong>Flutter</strong> and <strong>Laravel</strong> (leads, clients, tasks, invoices) — live on the Play Store and App Store.</li>
+              </ul>
+            </div>
+            <div class="tl-item">
+              <h4>Other products</h4>
+              <ul>
+                <!-- TODO(Rasel): add real number — time saved by CourtSync automation, if known -->
+                <li>Worked on <strong>RetailLife</strong> retail ERP and <strong>CourtSync</strong> food-court software (commissions, rent, service-charge automation).</li>
+                <li>Wrote <strong>554 commits in ROM_Web</strong>, the main RestroGreen codebase, plus 166 in Supplier Hub.</li>
+              </ul>
+            </div>
+          </div>
         </div>
       </div>
     </section>

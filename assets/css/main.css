@@ -182,6 +182,17 @@ h3 { font-size: 1.25rem; }
 .job ul { margin: 0; padding-left: 20px; max-width: 68ch; }
 .job li { margin-bottom: .55em; color: var(--muted); }
 .job li strong { color: var(--text); font-weight: 600; }
+/* Vertical timeline */
+.timeline { position: relative; margin: 4px 0 0; padding-left: 28px; }
+.timeline::before { content: ""; position: absolute; left: 7px; top: 8px; bottom: 8px; width: 2px; background: var(--card-border); }
+.tl-item { position: relative; margin-bottom: 24px; }
+.tl-item:last-child { margin-bottom: 0; }
+.tl-item::before {
+  content: ""; position: absolute; left: -26px; top: 8px;
+  width: 12px; height: 12px; border-radius: 50%;
+  background: var(--bg); border: 2px solid var(--accent);
+}
+.tl-item h4 { font-family: var(--display); font-size: 1.1rem; margin: 0 0 .5em; }
 
 /* ---------- projects ---------- */
 .filters { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 28px; }
