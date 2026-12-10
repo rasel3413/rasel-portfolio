@@ -84,7 +84,9 @@ h3 { font-size: 1.25rem; }
 /* ---------- header ---------- */
 .site-header {
   position: sticky; top: 0; z-index: 50;
-  background: rgba(10, 15, 28, .92);
+  /* Solid background (not translucent): a see-through header makes the
+     brand/menu text fail WCAG contrast checks. */
+  background: var(--bg);
   border-bottom: 1px solid var(--card-border);
 }
 .site-header .container { display: flex; align-items: center; gap: 24px; height: 60px; }
