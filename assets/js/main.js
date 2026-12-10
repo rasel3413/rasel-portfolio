@@ -102,8 +102,36 @@
   if (form) {
     var status = document.getElementById("form-status");
     var btn = form.querySelector('button[type="submit"]');
+    /* Client-side validation with inline messages (the form has
+       novalidate, so the browser bubble never shows instead). */
+    var fields = [
+      { el: form.querySelector("#name"), err: document.getElementById("name-error"),
+        test: function (v) { return v.trim().length >= 2; }, msg: "Please tell me your name." },
+      { el: form.querySelector("#email"), err: document.getElementById("email-error"),
+        test: function (v) { return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v.trim()); }, msg: "Please enter a valid email address." },
+      { el: form.querySelector("#subject"), err: document.getElementById("subject-error"),
+        test: function (v) { return v.trim().length >= 2; }, msg: "Please add a subject." },
+      { el: form.querySelector("#message"), err: document.getElementById("message-error"),
+        test: function (v) { return v.trim().length >= 10; }, msg: "Please write a message of at least 10 characters." }
+    ];
+    function showError(f, show) {
+      if (!f.err) return;
+      f.err.textContent = show ? f.msg : "";
+      f.err.hidden = !show;
+      f.el.setAttribute("aria-invalid", show ? "true" : "false");
+    }
+    fields.forEach(function (f) {
+      f.el.addEventListener("input", function () { if (f.el.value.trim()) { showError(f, false); } });
+    });
     form.addEventListener("submit", function (e) {
       e.preventDefault();
+      var firstBad = null;
+      fields.forEach(function (f) {
+        var bad = !f.test(f.el.value);
+        showError(f, bad);
+        if (bad && !firstBad) { firstBad = f; }
+      });
+      if (firstBad) { firstBad.el.focus(); return; }
       if (btn.disabled) return;
       btn.disabled = true;
       var original = btn.textContent;
@@ -130,6 +158,35 @@
         btn.disabled = false;
         btn.textContent = original;
       });
+    });
+  }
+
+  /* Copy email button */
+  var copyBtn = document.getElementById("copy-email");
+  if (copyBtn) {
+    copyBtn.addEventListener("click", function () {
+      var email = copyBtn.getAttribute("data-email");
+      var original = copyBtn.textContent;
+      function done() {
+        copyBtn.textContent = "Copied \u2713";
+        setTimeout(function () { copyBtn.textContent = original; }, 2000);
+      }
+      function fallbackCopy(text) {
+        var ta = document.createElement("textarea");
+        ta.value = text;
+        ta.style.position = "fixed";
+        ta.style.opacity = "0";
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand("copy"); } catch (e) {}
+        document.body.removeChild(ta);
+      }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(email).then(done, function () { fallbackCopy(email); done(); });
+      } else {
+        fallbackCopy(email);
+        done();
+      }
     });
   }
 })();

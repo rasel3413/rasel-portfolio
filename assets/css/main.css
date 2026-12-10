@@ -397,3 +397,10 @@ h3 { font-size: 1.25rem; }
 
 /* ---------- picture wrapper (Task 11: WebP <picture> keeps the old layout) ---------- */
 .card picture, .gallery-btn picture, .phone-frame picture, .about-grid picture { display: contents; }
+
+/* ---------- contact validation + copy email (Task 12) ---------- */
+.field-error { color: var(--bad); font-size: .9rem; margin: 4px 0 0; }
+.field-error[hidden] { display: none; }
+.contact-form input[aria-invalid="true"], .contact-form textarea[aria-invalid="true"] { border-color: var(--bad); }
+.copy-email { margin-left: 8px; background: transparent; color: var(--accent); border: 1px solid var(--card-border); border-radius: 999px; padding: 2px 10px; font: inherit; font-size: .85rem; cursor: pointer; }
+.copy-email:hover { border-color: var(--accent); }

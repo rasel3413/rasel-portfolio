@@ -46,7 +46,7 @@
   <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
   <link rel="preload" href="assets/fonts/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
   <script>try{var __t=localStorage.getItem("theme");if(!__t){__t=window.matchMedia("(prefers-color-scheme: light)").matches?"light":"dark";}document.documentElement.setAttribute("data-theme",__t);}catch(e){document.documentElement.setAttribute("data-theme","dark");}</script>
-  <link rel="stylesheet" href="assets/css/main.css?v=15">
+  <link rel="stylesheet" href="assets/css/main.css?v=16">
 </head>
 <body>
   <header class="site-header">
@@ -414,30 +414,35 @@
         <div class="contact-grid">
           <div>
             <ul class="contact-list">
-              <li><strong>Email</strong><a href="mailto:rasel341313@gmail.com">rasel341313@gmail.com</a></li>
+              <li><strong>Email</strong><a href="mailto:rasel341313@gmail.com">rasel341313@gmail.com</a> <button type="button" class="copy-email" id="copy-email" data-email="rasel341313@gmail.com">Copy email</button></li>
               <li><strong>LinkedIn</strong><a href="https://www.linkedin.com/in/rasel3413/" target="_blank" rel="noopener">linkedin.com/in/rasel3413</a></li>
               <li><strong>GitHub</strong><a href="https://github.com/rasel3413" target="_blank" rel="noopener">github.com/rasel3413</a></li>
+              <!-- TODO(Rasel): do you want your phone number public on this page? Remove the Phone line below if not. -->
               <li><strong>Phone</strong><a href="tel:+8801879911875">+880 1879-911875</a></li>
               <li><strong>Location</strong>Savar, Dhaka, Bangladesh (GMT+6)</li>
             </ul>
             <p class="contact-note">I work full-time, so I reply in the evenings (Bangladesh time) — usually within a day. For freelance work I take on bug fixes and small builds I can deliver fast.</p>
           </div>
-          <form class="contact-form" action="https://formspree.io/f/xeoagojg" method="POST">
+          <form class="contact-form" action="https://formspree.io/f/xeoagojg" method="POST" novalidate>
             <div>
               <label for="name">Your name</label>
-              <input type="text" id="name" name="name" autocomplete="name" required>
+              <input type="text" id="name" name="name" autocomplete="name" required aria-describedby="name-error">
+              <p class="field-error" id="name-error" hidden></p>
             </div>
             <div>
               <label for="email">Your email</label>
-              <input type="email" id="email" name="email" autocomplete="email" required>
+              <input type="email" id="email" name="email" autocomplete="email" required aria-describedby="email-error">
+              <p class="field-error" id="email-error" hidden></p>
             </div>
             <div>
               <label for="subject">Subject</label>
-              <input type="text" id="subject" name="subject" autocomplete="off" required>
+              <input type="text" id="subject" name="subject" autocomplete="off" required aria-describedby="subject-error">
+              <p class="field-error" id="subject-error" hidden></p>
             </div>
             <div>
               <label for="message">Message</label>
-              <textarea id="message" name="message" required></textarea>
+              <textarea id="message" name="message" required aria-describedby="message-error"></textarea>
+              <p class="field-error" id="message-error" hidden></p>
             </div>
             <!-- Honeypot: humans leave this empty, bots fill it in. -->
             <div class="hp" aria-hidden="true">
@@ -456,6 +461,7 @@
   <footer class="site-footer">
     <div class="container">
       <span>© 2026 Ahsan Habib Rasel</span>
+      <span>Built by hand, no frameworks · Last updated December 2026</span>
       <span class="spacer"></span>
       <a href="https://github.com/rasel3413" target="_blank" rel="noopener">GitHub</a>
       <a href="https://www.linkedin.com/in/rasel3413/" target="_blank" rel="noopener">LinkedIn</a>
@@ -466,6 +472,6 @@
 
     <script data-goatcounter="https://rasel.goatcounter.com/count"
           async src="https://gc.zgo.at/count.js"></script>
-  <script src="assets/js/main.js?v=6" defer></script>
+  <script src="assets/js/main.js?v=7" defer></script>
 </body>
 </html>
