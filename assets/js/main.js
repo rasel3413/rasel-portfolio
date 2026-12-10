@@ -58,11 +58,21 @@
   var cards = document.querySelectorAll(".project-grid .card");
   filterBtns.forEach(function (btn) {
     btn.addEventListener("click", function () {
-      filterBtns.forEach(function (b) { b.classList.remove("active"); });
+      filterBtns.forEach(function (b) {
+        b.classList.remove("active");
+        b.setAttribute("aria-pressed", "false");
+      });
       btn.classList.add("active");
+      btn.setAttribute("aria-pressed", "true");
       var f = btn.getAttribute("data-filter");
       cards.forEach(function (card) {
-        card.classList.toggle("is-hidden", !(f === "*" || card.classList.contains(f)));
+        var show = f === "*" || card.classList.contains(f);
+        card.classList.toggle("is-hidden", !show);
+        if (show) {
+          card.classList.remove("animate-in");
+          void card.offsetWidth; /* restart the fade-in animation */
+          card.classList.add("animate-in");
+        }
       });
     });
   });
@@ -123,3 +133,41 @@
     });
   }
 })();
+
+  /* Screenshot lightbox (project case-study pages) */
+  var lightbox = document.getElementById("lightbox");
+  if (lightbox) {
+    var lbImg = lightbox.querySelector(".lightbox-img");
+    var lbCaption = lightbox.querySelector(".lightbox-caption");
+    var lbClose = lightbox.querySelector(".lightbox-close");
+    var lastFocus = null;
+    function openLightbox(btn) {
+      var img = btn.querySelector("img");
+      lbImg.src = btn.getAttribute("data-full");
+      lbImg.alt = img ? img.alt : "";
+      var fig = btn.closest("figure");
+      var cap = fig ? fig.querySelector("figcaption") : null;
+      lbCaption.textContent = cap ? cap.textContent : "";
+      lastFocus = document.activeElement;
+      lightbox.hidden = false;
+      document.body.style.overflow = "hidden";
+      lbClose.focus();
+    }
+    function closeLightbox() {
+      lightbox.hidden = true;
+      document.body.style.overflow = "";
+      if (lastFocus) { lastFocus.focus(); }
+    }
+    document.querySelectorAll(".gallery-btn").forEach(function (btn) {
+      btn.addEventListener("click", function () { openLightbox(btn); });
+    });
+    lbClose.addEventListener("click", closeLightbox);
+    lightbox.addEventListener("click", function (e) { if (e.target === lightbox) { closeLightbox(); } });
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape" && !lightbox.hidden) { closeLightbox(); }
+    });
+    /* Only one focusable control in the dialog — keep Tab on it while open. */
+    lightbox.addEventListener("keydown", function (e) {
+      if (e.key === "Tab") { e.preventDefault(); lbClose.focus(); }
+    });
+  }

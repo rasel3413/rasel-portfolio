@@ -18,7 +18,7 @@
   <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
   <link rel="preload" href="assets/fonts/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
   <script>try{var __t=localStorage.getItem("theme");if(!__t){__t=window.matchMedia("(prefers-color-scheme: light)").matches?"light":"dark";}document.documentElement.setAttribute("data-theme",__t);}catch(e){document.documentElement.setAttribute("data-theme","dark");}</script>
-  <link rel="stylesheet" href="assets/css/main.css?v=8">
+  <link rel="stylesheet" href="assets/css/main.css?v=10">
 </head>
 <body>
   <header class="site-header">
@@ -139,16 +139,17 @@
         <h2>Projects</h2>
         <p class="lead">Real work first, then personal projects. Every project below is something I built or helped build — with a link to the code or the store listing.</p>
         <div class="filters" role="group" aria-label="Filter projects">
-          <button class="filter-btn active" data-filter="*">All</button>
-          <button class="filter-btn" data-filter="backend">Backend / Web</button>
-          <button class="filter-btn" data-filter="mobile">Mobile</button>
-          <button class="filter-btn" data-filter="personal">Personal</button>
+          <button class="filter-btn active" data-filter="*" aria-pressed="true">All</button>
+          <button class="filter-btn" data-filter="backend" aria-pressed="false">Backend / Web</button>
+          <button class="filter-btn" data-filter="mobile" aria-pressed="false">Mobile</button>
+          <button class="filter-btn" data-filter="personal" aria-pressed="false">Personal</button>
         </div>
         <div class="project-grid">
-          <article class="card backend mobile phone">
+          <article class="card backend mobile phone featured">
             <img src="assets/img/restrogreen-pos.jpg" alt="RestroGreen POS app on a phone" width="685" height="1137" loading="lazy">
             <div class="card-body">
               <span class="card-tag">Work · Backend + Mobile</span>
+              <span class="card-featured">Featured</span>
               <h3><a href="project-restrogreen.html">RestroGreen POS &amp; ERP</a></h3>
               <p>Laravel REST APIs and Business Portal for a multi-tenant restaurant ERP. POS, kitchen display, inventory, accounting, and payments for 500+ restaurants.</p>
               <ul class="tags"><li>Laravel</li><li>PHP</li><li>MySQL</li><li>Flutter</li></ul>
@@ -159,10 +160,11 @@
             </div>
           </article>
 
-          <article class="card mobile">
+          <article class="card mobile featured">
             <img src="assets/img/oneoffice-crm.jpg" alt="OneOffice CRM app screens" width="1000" height="562" loading="lazy">
             <div class="card-body">
               <span class="card-tag">Work · Mobile</span>
+              <span class="card-featured">Featured</span>
               <h3><a href="project-oneoffice-crm.html">OneOffice CRM</a></h3>
               <p>Cross-platform CRM app in Flutter with a Laravel backend — leads, clients, tasks, and invoices with live sync. On the Play Store and App Store.</p>
               <ul class="tags"><li>Flutter</li><li>Laravel</li><li>MySQL</li></ul>
@@ -216,6 +218,8 @@
             <img src="assets/img/ecommerce-system.jpg" alt="E-Commerce System web app" width="1000" height="562" loading="lazy">
             <div class="card-body">
               <span class="card-tag">Personal · Backend / Web</span>
+              <span class="card-label">Team project</span>
+              <!-- TODO(Rasel): state your contribution to the E-Commerce System -->
               <h3><a href="project-ecommerce-system.html">E-Commerce System</a></h3>
               <p>Online shop in Django and Python with payment integration, an admin dashboard, and CI/CD with automated tests.</p>
               <ul class="tags"><li>Django</li><li>Python</li><li>GitHub Actions</li></ul>
@@ -361,6 +365,6 @@
 
     <script data-goatcounter="https://rasel.goatcounter.com/count"
           async src="https://gc.zgo.at/count.js"></script>
-  <script src="assets/js/main.js?v=4" defer></script>
+  <script src="assets/js/main.js?v=6" defer></script>
 </body>
 </html>

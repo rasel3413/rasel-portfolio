@@ -9,7 +9,7 @@
   <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
   <link rel="preload" href="assets/fonts/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
   <script>try{var __t=localStorage.getItem("theme");if(!__t){__t=window.matchMedia("(prefers-color-scheme: light)").matches?"light":"dark";}document.documentElement.setAttribute("data-theme",__t);}catch(e){document.documentElement.setAttribute("data-theme","dark");}</script>
-  <link rel="stylesheet" href="assets/css/main.css?v=8">
+  <link rel="stylesheet" href="assets/css/main.css?v=10">
 </head>
 <body>
   <header class="site-header">
@@ -32,28 +32,73 @@
       <a href="index.html#work" class="back-link">← Back to work</a>
       <p class="eyebrow">Work · Backend / Web</p>
       <h1>Supplier Hub</h1>
+      <dl class="summary-bar">
+        <div><dt>Role</dt><dd>Software Engineer — Mobile &amp; Backend</dd></div>
+        <div><dt>Duration</dt><dd><!-- TODO(Rasel): how long did this project run? Please give the start and end dates, or the duration. --></dd></div>
+        <div><dt>Team size</dt><dd><!-- TODO(Rasel): how many people were on the team, and what was your part in it? --></dd></div>
+        <div><dt>Stack</dt><dd><ul class="tags"><li>Laravel</li><li>PHP</li><li>MySQL</li></ul></dd></div>
+        <div><dt>Links</dt><dd><a href="mailto:rasel341313@gmail.com">Ask me about it</a></dd></div>
+      </dl>
+      <div class="detail-links">
+          <a href="mailto:rasel341313@gmail.com" class="btn btn-ghost">Ask me about it</a>
+      </div>
       <div class="detail-body">
-        <div class="detail-hero">
-          <img src="assets/img/supplier-hub.jpg" alt="Supplier Hub web app" width="1000" height="562" loading="lazy">
-        </div>
-        <div>
-          <h2>What it is</h2>
+        <section>
+          <h2>The problem</h2>
           <p>Supplier Hub is a B2B marketplace that connects restaurants and shops with suppliers: supplier onboarding, ordering, and a shared product catalogue in one place.</p>
-        </div>
-        <div>
-          <h2>What I did</h2>
+        </section>
+        <section>
+          <h2>Constraints</h2>
+          <!-- TODO(Rasel): were there any constraints on this project (for example offline use, old devices, data isolation, payment rules)? Please list the ones that applied. -->
+        </section>
+        <section>
+          <h2>What I built</h2>
           <ul>
             <li>Worked on the Laravel backend — <strong>166 commits</strong> in Supplier_Hub_Web.</li>
             <li>Supplier onboarding, ordering flows, and catalogue features in Laravel/PHP with MySQL.</li>
           </ul>
-        </div>
-        <div>
-          <h2>Stack</h2>
-          <ul class="tags"><li>Laravel</li><li>PHP</li><li>MySQL</li></ul>
-        </div>
-        <div class="detail-links">
-          <a href="mailto:rasel341313@gmail.com" class="btn btn-ghost">Ask me about it</a>
-        </div>
+        </section>
+        <section>
+          <h2>Architecture</h2>
+      <svg class="arch-diagram" viewBox="0 0 640 150" role="img" aria-label="Laravel web app talks to a Laravel backend, which reads and writes MySQL." style="width:100%;height:auto">
+        <defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="currentColor"></path></marker></defs>
+        <rect x="10" y="45" width="180" height="60" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"></rect>
+        <text x="100.0" y="75.0" text-anchor="middle" font-size="14">Laravel web app</text>
+        <rect x="245" y="45" width="180" height="60" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"></rect>
+        <text x="335.0" y="75.0" text-anchor="middle" font-size="14">Laravel backend</text>
+        <rect x="480" y="45" width="150" height="60" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"></rect>
+        <text x="555.0" y="75.0" text-anchor="middle" font-size="14">MySQL</text>
+        <line x1="190" y1="75" x2="242" y2="75" stroke="currentColor" stroke-width="1.5" marker-end="url(#arr)"></line>
+        <line x1="425" y1="75" x2="477" y2="75" stroke="currentColor" stroke-width="1.5" marker-end="url(#arr)"></line>
+      </svg>
+          <!-- TODO(Rasel): please verify this diagram -->
+        </section>
+        <section>
+          <h2>Hard problem I solved</h2>
+          <!-- TODO(Rasel): what was the hardest problem you solved on this project? Please describe it in a few sentences. -->
+        </section>
+        <section>
+          <h2>Results</h2>
+          <!-- TODO(Rasel): what were the results of this project? Please share any numbers you can stand behind (users, downloads, feedback) or leave this section out. -->
+        </section>
+        <section>
+          <h2>What I'd do differently</h2>
+          <!-- TODO(Rasel): what would you do differently if you built this project again? -->
+        </section>
+        <section>
+          <h2>Screenshots</h2>
+      <div class="gallery" role="group" aria-label="Screenshots">
+        <figure class="gallery-item">
+          <button type="button" class="gallery-btn" data-full="assets/img/supplier-hub.jpg" aria-label="View screenshot: Supplier Hub web app"><img src="assets/img/supplier-hub.jpg" alt="Supplier Hub web app" width="1000" height="562" loading="lazy"></button>
+          <figcaption>Supplier Hub web app</figcaption>
+        </figure>
+      </div>
+      <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Screenshot viewer" hidden><button type="button" class="lightbox-close" aria-label="Close screenshot viewer">✕ Close</button><img class="lightbox-img" src="" alt=""><p class="lightbox-caption"></p></div>
+        </section>
+      <nav class="project-nav" aria-label="More projects">
+        <a href="project-oneoffice-crm.html" class="project-nav-prev">← Previous: OneOffice CRM</a>
+        <a href="project-github-repo-explorer.html" class="project-nav-next">Next: GitHub Repository Explorer →</a>
+      </nav>
       </div>
     </div>
   </main>
@@ -69,6 +114,6 @@
   </footer>
     <script data-goatcounter="https://rasel.goatcounter.com/count"
           async src="https://gc.zgo.at/count.js"></script>
-  <script src="assets/js/main.js?v=4" defer></script>
+  <script src="assets/js/main.js?v=6" defer></script>
 </body>
 </html>
