@@ -1,0 +1,10 @@
+Site base URL: https://rasel3413.github.io/rasel-portfolio/
+
+To switch to a custom domain (for example https://ahsanrasel.dev/):
+  1. Replace the CNAME file's contents with one line: just the domain
+     (no https://, no trailing slash), e.g. ahsanrasel.dev
+  2. Run this one command from the repo root to update every canonical,
+     og:, twitter:, sitemap, robots, and JSON-LD URL:
+     sed -i 's|https://rasel3413.github.io/rasel-portfolio/|https://ahsanrasel.dev/|g' index.html project-*.html blog/*.html 404.html sitemap.xml robots.txt
+     (Replace https://ahsanrasel.dev/ with your real domain.)
+  3. Update this file with the new base URL.
