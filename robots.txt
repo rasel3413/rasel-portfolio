@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://rasel3413.github.io/rasel-portfolio/sitemap.xml

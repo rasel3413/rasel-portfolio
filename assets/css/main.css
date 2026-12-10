@@ -394,3 +394,6 @@ h3 { font-size: 1.25rem; }
 .testimonial blockquote { margin: 0 0 12px; color: var(--text); font-size: 1.05rem; }
 .testimonial blockquote p { margin: 0; }
 .testimonial figcaption { color: var(--muted); font-size: .95rem; }
+
+/* ---------- picture wrapper (Task 11: WebP <picture> keeps the old layout) ---------- */
+.card picture, .gallery-btn picture, .phone-frame picture, .about-grid picture { display: contents; }
