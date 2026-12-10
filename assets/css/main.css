@@ -1,5 +1,13 @@
-/* Ahsan Habib Rasel — portfolio. Hand-written, no frameworks, no webfonts.
-   System font stack only: zero font downloads, nothing render-blocking. */
+/* Ahsan Habib Rasel — portfolio. Hand-written, no frameworks.
+   One self-hosted display font (Space Grotesk woff2); system stack for body. */
+
+@font-face {
+  font-family: "Space Grotesk";
+  src: url("../fonts/space-grotesk.woff2") format("woff2");
+  font-weight: 300 700;
+  font-style: normal;
+  font-display: swap;
+}
 
 :root {
   --bg: #0a0f1c;
@@ -17,8 +25,28 @@
   --radius: 12px;
   --max: 1080px;
   --font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --display: "Space Grotesk", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
   --mono: ui-monospace, "SF Mono", "Cascadia Code", Consolas, monospace;
 }
+
+/* Light theme — same contrast discipline: text ~13:1, muted ~7:1 on --bg. */
+[data-theme="light"] {
+  --bg: #f3f5f9;
+  --bg-soft: #e7ebf2;
+  --card: #ffffff;
+  --card-border: #d3dae6;
+  --text: #101828;
+  --muted: #475467;
+  --faint: #667085;
+  --accent: #1f66c0;
+  --accent-dark: #17549e;
+  --accent-soft: rgba(31, 102, 192, .1);
+  --good: #157347;
+  --bad: #b42318;
+}
+/* Dark text on the blue primary button fails AA in the light theme — use white there. */
+[data-theme="light"] .btn-primary { color: #fff; }
+[data-theme="light"] .btn-primary:hover { color: #fff; }
 
 * { box-sizing: border-box; }
 
@@ -44,7 +72,7 @@ a:hover { text-decoration: underline; }
 .section { padding: 72px 0; }
 .section + .section { border-top: 1px solid var(--card-border); }
 
-h1, h2, h3 { line-height: 1.2; margin: 0 0 .5em; letter-spacing: -.01em; }
+h1, h2, h3 { font-family: var(--display); line-height: 1.2; margin: 0 0 .5em; letter-spacing: -.01em; }
 h2 { font-size: 1.9rem; }
 h3 { font-size: 1.25rem; }
 .lead { color: var(--muted); font-size: 1.12rem; max-width: 62ch; }
@@ -60,9 +88,17 @@ h3 { font-size: 1.25rem; }
   border-bottom: 1px solid var(--card-border);
 }
 .site-header .container { display: flex; align-items: center; gap: 24px; height: 60px; }
-.brand { font-weight: 800; font-size: 1.15rem; color: var(--text); }
+.brand { font-family: var(--display); font-weight: 800; font-size: 1.15rem; color: var(--text); }
 .brand span { color: var(--accent); }
 .brand:hover { text-decoration: none; }
+.theme-toggle {
+  background: none; border: 1px solid var(--card-border); color: var(--muted);
+  border-radius: 8px; padding: 7px 10px; font-size: 1rem; line-height: 1; cursor: pointer;
+}
+.theme-toggle:hover { color: var(--text); border-color: var(--accent); }
+.theme-toggle .icon-sun { display: none; }
+[data-theme="light"] .theme-toggle .icon-sun { display: inline; }
+[data-theme="light"] .theme-toggle .icon-moon { display: none; }
 .nav { margin-left: auto; display: flex; gap: 4px; }
 .nav a {
   color: var(--muted); padding: 8px 12px; border-radius: 8px; font-size: .98rem;
@@ -87,7 +123,15 @@ h3 { font-size: 1.25rem; }
 .btn[disabled] { opacity: .6; cursor: wait; }
 
 /* ---------- hero ---------- */
-.hero { padding: 84px 0 64px; }
+.hero {
+  padding: 84px 0 64px;
+  background:
+    radial-gradient(640px 320px at 82% 18%, rgba(94, 168, 255, .13), transparent 62%),
+    radial-gradient(520px 300px at 8% 82%, rgba(94, 168, 255, .07), transparent 62%),
+    linear-gradient(rgba(94, 168, 255, .045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(94, 168, 255, .045) 1px, transparent 1px);
+  background-size: auto, auto, 48px 48px, 48px 48px;
+}
 .hero-grid { display: grid; grid-template-columns: 1fr; gap: 36px; align-items: center; }
 .hero h1 { font-size: 2.7rem; margin: 0 0 .35em; }
 .hero .role { color: var(--accent); font-size: 1.35rem; font-weight: 700; margin: 0 0 .6em; }
@@ -151,6 +195,11 @@ h3 { font-size: 1.25rem; }
 .card {
   background: var(--card); border: 1px solid var(--card-border); border-radius: var(--radius);
   overflow: hidden; display: flex; flex-direction: column;
+  transition: transform .25s ease, border-color .25s ease, box-shadow .25s ease;
+}
+.card:hover {
+  transform: translateY(-4px); border-color: var(--accent);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, .35), 0 0 0 1px var(--accent-soft);
 }
 .card img { width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; object-position: top; background: var(--bg-soft); }
 /* Phone screenshots: the whole screen, centred inside the same 4:3 frame — nothing cut off.
@@ -237,6 +286,12 @@ h3 { font-size: 1.25rem; }
   @keyframes fade { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
   .status-dot { animation: pulse 2s ease-in-out infinite; }
   @keyframes pulse { 0%, 100% { box-shadow: 0 0 0 0 rgba(74, 222, 128, .5); } 50% { box-shadow: 0 0 0 6px rgba(74, 222, 128, 0); } }
+  /* Scroll reveal — the .reveal class is added by JS only, so no-JS still shows content. */
+  .reveal { opacity: 0; transform: translateY(14px); transition: opacity .55s ease-out, transform .55s ease-out; }
+  .reveal.visible { opacity: 1; transform: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .card, .card:hover { transition: none; transform: none; }
 }
 
 /* ---------- responsive ---------- */

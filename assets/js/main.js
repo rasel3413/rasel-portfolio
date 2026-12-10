@@ -21,6 +21,38 @@
     });
   }
 
+  /* Theme toggle — persisted in localStorage; default is the system
+     preference, applied by the small inline script in <head> so the
+     first paint already uses the right theme. */
+  var themeToggle = document.getElementById("theme-toggle");
+  function syncThemeButton() {
+    if (!themeToggle) return;
+    var light = document.documentElement.getAttribute("data-theme") === "light";
+    themeToggle.setAttribute("aria-pressed", light ? "true" : "false");
+    themeToggle.setAttribute("aria-label", light ? "Switch to dark theme" : "Switch to light theme");
+  }
+  if (themeToggle) {
+    themeToggle.addEventListener("click", function () {
+      var next = document.documentElement.getAttribute("data-theme") === "light" ? "dark" : "light";
+      document.documentElement.setAttribute("data-theme", next);
+      try { localStorage.setItem("theme", next); } catch (e) {}
+      syncThemeButton();
+    });
+    syncThemeButton();
+  }
+
+  /* Scroll reveal — skipped entirely under prefers-reduced-motion.
+     The .reveal class is added here, so with JS off nothing is hidden. */
+  if (window.matchMedia("(prefers-reduced-motion: no-preference)").matches && "IntersectionObserver" in window) {
+    var revealEls = document.querySelectorAll("main .section");
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (en.isIntersecting) { en.target.classList.add("visible"); io.unobserve(en.target); }
+      });
+    }, { threshold: 0.12 });
+    revealEls.forEach(function (el) { el.classList.add("reveal"); io.observe(el); });
+  }
+
   /* Project filter */
   var filterBtns = document.querySelectorAll(".filter-btn");
   var cards = document.querySelectorAll(".project-grid .card");
