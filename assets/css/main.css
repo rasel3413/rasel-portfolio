@@ -387,3 +387,10 @@ h3 { font-size: 1.25rem; }
 .post-meta { color: var(--faint); font-size: .95rem; margin: 0 0 1em; }
 .post-body { max-width: 68ch; }
 .post-body p { color: var(--muted); }
+
+/* ---------- testimonials (Task 10, hidden until the first real quote) ---------- */
+.testimonial-list { display: grid; gap: 16px; max-width: 68ch; }
+.testimonial { background: var(--card); border: 1px solid var(--card-border); border-radius: var(--radius); padding: 20px; margin: 0; }
+.testimonial blockquote { margin: 0 0 12px; color: var(--text); font-size: 1.05rem; }
+.testimonial blockquote p { margin: 0; }
+.testimonial figcaption { color: var(--muted); font-size: .95rem; }
