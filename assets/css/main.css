@@ -130,9 +130,11 @@ h3 { font-size: 1.25rem; }
   background: var(--card); border: 1px solid var(--card-border); border-radius: var(--radius);
   overflow: hidden; display: flex; flex-direction: column;
 }
-.card img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; object-position: top; background: var(--bg-soft); }
-/* Phone screenshots: a compact top-crop at a width the 720px source can render sharply even on 3x screens. */
-.card.phone img { width: 225px; height: 300px; aspect-ratio: auto; object-fit: cover; object-position: top; margin: 0 auto; background: var(--bg-soft); }
+.card img { width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; object-position: top; background: var(--bg-soft); }
+/* Phone screenshots: the whole screen, centred inside the same 4:3 frame — nothing cut off.
+   height:auto above is what makes aspect-ratio work: the HTML height attributes
+   (1137/1600px) used to win over aspect-ratio and blow the cards up. */
+.card.phone img { object-fit: contain; background: linear-gradient(160deg, #182642 0%, #0e1526 72%); }
 .card-body { padding: 18px; display: flex; flex-direction: column; flex: 1; }
 .card-tag { color: var(--accent); font-family: var(--mono); font-size: .78rem; text-transform: uppercase; letter-spacing: .1em; }
 .card h3 { margin: .35em 0 .4em; font-size: 1.18rem; }
