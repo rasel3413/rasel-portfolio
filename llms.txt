@@ -1,0 +1,36 @@
+# Ahsan Habib Rasel
+
+> Software engineer (mobile & backend) at Fronture Technologies Ltd. in Dhaka, Bangladesh. Builds Laravel/PHP REST APIs and Flutter apps for restaurant and retail ERP/POS software, including RestroGreen, a restaurant ERP used by 500+ restaurants. Open to opportunities.
+
+- Location: Savar, Dhaka, Bangladesh (GMT+6)
+- Current role: Software Engineer — Mobile & Backend, Fronture Technologies Ltd. (July 2024 – present)
+- Main skills: PHP, Laravel, MySQL, Flutter, REST APIs. Also Kotlin, Android SDK, Django, Firebase, Bloc.
+- Payments and hardware: Stripe, SSLCommerz, bank POS terminals (EBL, City Bank), Bluetooth LE thermal printing.
+- Education: M.Sc. CSE (2024–2025, CGPA 3.50) and B.Sc. CSE (2019–2024, CGPA 3.62), Jahangirnagar University.
+- Research: "Modeling the Sharing and Diffusion of Fake News", IEEE SPICSCON 2024.
+- Competitive programming: Codeforces max rating 1417 (Specialist), 2000+ problems solved, ICPC 2022 Asia Dhaka Regional.
+- Contact: rasel341313@gmail.com
+
+## Portfolio
+
+- [Home](https://rasel3413.github.io/rasel-portfolio/): About, experience, projects, skills, and contact.
+- [Resume (PDF)](https://rasel3413.github.io/rasel-portfolio/assets/resume/Ahsan_Habib_Rasel_Resume.pdf): Full resume.
+
+## Work projects
+
+- [RestroGreen POS & ERP](https://rasel3413.github.io/rasel-portfolio/project-restrogreen.html): Laravel REST APIs and Business Portal for a multi-tenant restaurant ERP used by 500+ restaurants — POS, kitchen display, inventory, accounting, and payments.
+- [OneOffice CRM](https://rasel3413.github.io/rasel-portfolio/project-oneoffice-crm.html): Cross-platform CRM app in Flutter with a Laravel backend — leads, clients, tasks, and invoices. Live on the Play Store and App Store.
+- [Supplier Hub](https://rasel3413.github.io/rasel-portfolio/project-supplier-hub.html): B2B supplier marketplace in Laravel — supplier onboarding, ordering, and a shared catalogue.
+
+## Personal projects
+
+- [GitHub Repository Explorer](https://rasel3413.github.io/rasel-portfolio/project-github-repo-explorer.html): Flutter app that searches GitHub repositories, with offline caching in Hive and clean architecture.
+- [JU Blood Bank](https://rasel3413.github.io/rasel-portfolio/project-ju-blood-bank.html): Android app in Kotlin for finding blood donors at Jahangirnagar University, with Firebase and Google Maps.
+- [E-Commerce System](https://rasel3413.github.io/rasel-portfolio/project-ecommerce-system.html): Team project — online shop in Django with payment integration, an admin dashboard, and CI/CD.
+- [Hall Seat Management](https://rasel3413.github.io/rasel-portfolio/project-hall-seat.html): Django web app for university hostel room allocation and complaints.
+
+## Profiles
+
+- [GitHub](https://github.com/rasel3413)
+- [LinkedIn](https://www.linkedin.com/in/rasel3413/)
+- [IEEE paper](https://ieeexplore.ieee.org/document/10940155)
