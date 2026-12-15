@@ -3,10 +3,11 @@
 <head>
   <meta charset="utf-8">
   <!-- Base URL: https://rasel3413.github.io/rasel-portfolio/ (see SITE-URL.txt for the one-line domain switch) -->
-    <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Ahsan Habib Rasel | Software Engineer</title>
   <meta name="description" content="Ahsan Habib Rasel is a software engineer at Fronture Technologies in Dhaka. He builds Laravel REST APIs and Flutter apps for restaurant and retail ERP/POS software used by 500+ restaurants.">
   <link rel="canonical" href="https://rasel3413.github.io/rasel-portfolio/">
+  <meta name="theme-color" content="#070b14">
   <meta property="og:title" content="Ahsan Habib Rasel | Software Engineer">
   <meta property="og:description" content="Ahsan Habib Rasel is a software engineer at Fronture Technologies in Dhaka. He builds Laravel REST APIs and Flutter apps for restaurant and retail ERP/POS software used by 500+ restaurants.">
   <meta property="og:type" content="website">
@@ -24,6 +25,7 @@
     "@type": "Person",
     "@id": "https://rasel3413.github.io/rasel-portfolio/#person",
     "name": "Ahsan Habib Rasel",
+    "alternateName": "MD Ahsan Habib Rasel",
     "jobTitle": "Software Engineer — Mobile & Backend",
     "description": "Software engineer who builds Laravel REST APIs and Flutter apps for restaurant and retail ERP/POS software used by 500+ restaurants.",
     "image": "https://rasel3413.github.io/rasel-portfolio/assets/img/my-profile-img.jpg",
@@ -31,11 +33,15 @@
     "address": { "@type": "PostalAddress", "addressLocality": "Savar, Dhaka", "addressCountry": "BD" },
     "worksFor": { "@type": "Organization", "name": "Fronture Technologies Ltd." },
     "alumniOf": { "@type": "CollegeOrUniversity", "name": "Jahangirnagar University" },
-    "knowsAbout": ["PHP", "Laravel", "MySQL", "Flutter", "Dart", "REST APIs", "Kotlin", "Android", "Django", "Firebase", "Payment integration", "POS systems", "ERP software"],
+    "knowsAbout": ["PHP", "Laravel", "MySQL", "Flutter", "Dart", "REST APIs", "FastAPI", "Python", "Kotlin", "Android", "Django", "Firebase", "Payment integration", "POS systems", "ERP software"],
     "url": "https://rasel3413.github.io/rasel-portfolio/",
     "sameAs": [
       "https://github.com/rasel3413",
-      "https://www.linkedin.com/in/rasel3413/"
+      "https://www.linkedin.com/in/rasel3413/",
+      "https://codeforces.com/profile/Rasel_367",
+      "https://leetcode.com/Rasel_28_367/",
+      "https://www.codechef.com/users/rasel_28_367",
+      "https://atcoder.jp/users/Rasel_28_367"
     ],
     "subjectOf": {
       "@type": "ScholarlyArticle",
@@ -46,77 +52,121 @@
     }
   }
   </script>
-  <!-- TODO(Rasel): add your Codeforces profile URL to the sameAs list above -->
   <meta name="author" content="Ahsan Habib Rasel">
   <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
   <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
   <link rel="preload" href="assets/fonts/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
   <script>try{var __t=localStorage.getItem("theme");if(!__t){__t=window.matchMedia("(prefers-color-scheme: light)").matches?"light":"dark";}document.documentElement.setAttribute("data-theme",__t);}catch(e){document.documentElement.setAttribute("data-theme","dark");}</script>
-  <link rel="stylesheet" href="assets/css/main.css?v=18">
+  <link rel="stylesheet" href="assets/css/main.css?v=20">
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="ambient" aria-hidden="true"><div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div></div>
+
+  <!-- Icon sprite -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <defs><linearGradient id="ring-grad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#34d399"/><stop offset=".5" stop-color="#22d3ee"/><stop offset="1" stop-color="#a78bfa"/></linearGradient></defs>
+    <symbol id="i-gh" viewBox="0 0 24 24"><path fill="currentColor" d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.7 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></symbol>
+    <symbol id="i-in" viewBox="0 0 24 24"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M4 4h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2Zm18 2-10 7L2 6"/></symbol>
+    <symbol id="i-code" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+    <symbol id="i-cal" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 2v4M8 2v4M3 10h18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+    <symbol id="i-org" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M3 21h18M5 21V7l7-4 7 4v14M9 21v-6h6v6"/></symbol>
+    <symbol id="i-ext" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M7 17 17 7M8 7h9v9"/></symbol>
+    <symbol id="i-dl" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></symbol>
+    <symbol id="i-l" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="m15 18-6-6 6-6"/></symbol>
+    <symbol id="i-r" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="m9 18 6-6-6-6"/></symbol>
+    <symbol id="i-db" viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="9" ry="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="M21 12c0 1.7-4 3-9 3s-9-1.3-9-3M3 5v14c0 1.7 4 3 9 3s9-1.3 9-3V5" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+    <symbol id="i-card" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M2 10h20" stroke="currentColor" stroke-width="2"/></symbol>
+    <symbol id="i-mob" viewBox="0 0 24 24"><rect x="5" y="2" width="14" height="20" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 18h.01" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path fill="#34d399" d="M3.6 1.8 13.8 12 3.6 22.2a1.4 1.4 0 0 1-.6-1.2V3c0-.5.2-.9.6-1.2Z"/><path fill="#fbbf24" d="m17.3 8.5-3.5 3.5 3.5 3.5 4-2.3c.9-.5.9-1.9 0-2.4l-4-2.3Z"/><path fill="#ef4444" d="M13.8 12 3.6 22.2c.4.3 1 .3 1.5 0l12.2-6.7L13.8 12Z"/><path fill="#3b82f6" d="M13.8 12 17.3 8.5 5.1 1.8c-.5-.3-1.1-.3-1.5 0L13.8 12Z"/></symbol>
+    <symbol id="i-apple" viewBox="0 0 24 24"><path fill="#fff" d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9 0 0-2.7-1-2.7-4.1ZM13.9 4.9c.7-.9 1.2-2 1-3.2-1 0-2.3.7-3 1.6-.7.8-1.2 2-1.1 3.1 1.2.1 2.3-.6 3.1-1.5Z"/></symbol>
+  </svg>
+
   <header class="site-header">
     <div class="container">
       <a href="#hero" class="brand">Ahsan<span>.dev</span></a>
-      <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to light theme" aria-pressed="false"><span class="icon-moon" aria-hidden="true">☾</span><span class="icon-sun" aria-hidden="true">☀</span></button>
-      <button class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="nav" aria-label="Open menu">☰ Menu</button>
       <nav class="nav" id="nav" aria-label="Main">
-        <a href="#hero" class="active">Home</a>
         <a href="#about">About</a>
         <a href="#experience">Experience</a>
+        <a href="#apps">Apps</a>
         <a href="#work">Work</a>
         <a href="#skills">Skills</a>
+        <a href="#problem-solving">Problem solving</a>
         <a href="#contact">Contact</a>
       </nav>
+      <a href="assets/resume/Ahsan_Habib_Rasel_Resume.pdf" class="btn btn-primary btn-sm header-cta" download><svg aria-hidden="true"><use href="#i-dl"/></svg>Resume</a>
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to light theme" aria-pressed="false"><span class="icon-moon" aria-hidden="true">☾</span><span class="icon-sun" aria-hidden="true">☀</span></button>
+      <button class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="nav" aria-label="Open menu">☰ Menu</button>
     </div>
   </header>
 
-  <main>
+  <main id="main">
     <!-- Hero -->
     <section class="hero fade-in" id="hero">
-      <div class="container hero-grid">
-        <div class="hero-copy">
-          <p class="eyebrow"><span class="eb-full">Software Engineer — Dhaka, Bangladesh</span><span class="eb-short">Software Engineer · Dhaka</span></p>
-          <p class="status-badge"><span class="status-dot" aria-hidden="true"></span> Open to opportunities</p>
-          <h1>Ahsan Habib Rasel</h1>
-          <p class="role">Laravel backends &amp; Flutter apps for restaurant and retail software</p>
-          <p>I build the APIs and mobile apps behind RestroGreen, a restaurant ERP used by 500+ restaurants — POS, kitchen display, inventory, accounting, and payments.</p>
-          <div class="hero-cta">
-            <a href="#work" class="btn btn-primary">View my work</a>
-            <a href="mailto:rasel341313@gmail.com" class="btn btn-ghost">Email me</a>
-            <a href="assets/resume/Ahsan_Habib_Rasel_Resume.pdf" class="btn btn-ghost" download>Download resume (PDF)</a>
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <p class="status-badge"><span class="status-dot" aria-hidden="true"></span> Open to opportunities</p>
+            <h1><span class="hello">Hi, I'm</span><span class="grad">Ahsan Habib Rasel</span></h1>
+            <p class="role"><span class="sr-only">Software engineer building Laravel REST APIs and Flutter apps for restaurant and retail ERP/POS software.</span><span aria-hidden="true">&gt; <span id="typed" data-roles="Laravel REST APIs|Flutter apps for Android &amp; iOS|multi-tenant restaurant ERP / POS|payment &amp; bank POS integrations|fast MySQL schemas &amp; queries">Laravel REST APIs &amp; Flutter apps</span><span class="caret"></span></span></p>
+            <p class="sum">Software engineer at <strong>Fronture Technologies</strong> in Dhaka. I build the APIs and mobile apps behind <strong>RestroGreen</strong>, a restaurant ERP used by <strong>500+ restaurants</strong> in the UK, USA and the Middle East: POS, kitchen display, inventory, accounting and payments.</p>
+            <div class="hero-cta">
+              <a href="#apps" class="btn btn-primary"><svg aria-hidden="true"><use href="#i-mob"/></svg>See my apps</a>
+              <a href="mailto:rasel341313@gmail.com" class="btn btn-ghost"><svg aria-hidden="true"><use href="#i-mail"/></svg>Email me</a>
+              <a href="assets/resume/Ahsan_Habib_Rasel_Resume.pdf" class="btn btn-ghost" download><svg aria-hidden="true"><use href="#i-dl"/></svg>Resume (PDF)</a>
+            </div>
+            <ul class="socials">
+              <li><a href="https://github.com/rasel3413" target="_blank" rel="noopener" aria-label="GitHub"><svg aria-hidden="true"><use href="#i-gh"/></svg></a></li>
+              <li><a href="https://www.linkedin.com/in/rasel3413/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg aria-hidden="true"><use href="#i-in"/></svg></a></li>
+              <li><a href="https://codeforces.com/profile/Rasel_367" target="_blank" rel="noopener" aria-label="Codeforces"><svg aria-hidden="true"><use href="#i-code"/></svg></a></li>
+              <li><a href="mailto:rasel341313@gmail.com" aria-label="Email"><svg aria-hidden="true"><use href="#i-mail"/></svg></a></li>
+            </ul>
           </div>
-          <ul class="hero-stats">
-            <li><strong>500+</strong><span>restaurants use RestroGreen</span></li>
-            <li><strong>2+ yrs</strong><span>at Fronture Technologies</span></li>
-            <li><strong>Live</strong><span>on Play Store &amp; App Store</span></li>
-          </ul>
-          <p class="hero-contact">Reach me fastest at <a href="mailto:rasel341313@gmail.com">rasel341313@gmail.com</a> — I usually reply within a day.</p>
+          <div class="hero-visual">
+            <button type="button" class="hero-phone p1" data-lightbox="hero" data-caption="RestroGreen KDS — new-order notification" aria-label="View screenshot: RestroGreen KDS"><img src="assets/img/apps/kds-1.webp" alt="RestroGreen KDS screenshot: new-order notification in the kitchen" width="540" height="960"></button>
+            <button type="button" class="hero-phone p2" data-lightbox="hero" data-caption="RestroGreen POS — orders sorted by table" aria-label="View screenshot: RestroGreen POS"><img src="assets/img/apps/pos-1.webp" alt="RestroGreen POS screenshot: orders sorted by table" width="540" height="960" fetchpriority="high"></button>
+            <button type="button" class="hero-phone p3" data-lightbox="hero" data-caption="OneOffice CRM — dashboard" aria-label="View screenshot: OneOffice CRM"><img src="assets/img/apps/oneoffice-1.webp" alt="OneOffice CRM screenshot: centralised dashboard" width="540" height="960"></button>
+            <div class="chip-float cf1" aria-hidden="true"><span class="ic">🍽️</span><span><b>500+</b>restaurants live</span></div>
+            <div class="chip-float cf2" aria-hidden="true"><span class="ic">🚀</span><span><b>9 store listings</b>Play &amp; App Store</span></div>
+          </div>
         </div>
-        <div class="hero-visual" aria-hidden="true">
-          <div class="phone-frame"><picture><source type="image/webp" srcset="assets/img/restrogreen-pos-480.webp 480w, assets/img/restrogreen-pos.webp 685w" sizes="(max-width: 640px) 480px, 800px"><img src="assets/img/restrogreen-pos.jpg" alt="" width="685" height="1137"></picture></div>
-        </div>
+        <ul class="hero-stats">
+          <li class="glass"><strong data-count="500" data-suffix="+">500+</strong><span>restaurants use RestroGreen</span></li>
+          <li class="glass"><strong data-count="2" data-suffix="+ yrs">2+ yrs</strong><span>at Fronture Technologies</span></li>
+          <li class="glass"><strong data-count="2000" data-suffix="+">2,000+</strong><span>coding problems solved</span></li>
+          <li class="glass"><strong data-count="1417">1,417</strong><span>Codeforces max rating</span></li>
+        </ul>
       </div>
     </section>
+
+    <div class="marquee" aria-hidden="true">
+      <ul class="track">
+        <li>Laravel</li><li>PHP</li><li>MySQL</li><li>Flutter</li><li>Dart</li><li>REST APIs</li><li>FastAPI</li><li>Python</li><li>Kotlin</li><li>Firebase</li><li>Bloc</li><li>Stripe</li><li>SSLCommerz</li><li>Bank POS</li><li>Play Console</li><li>App Store Connect</li>
+        <li>Laravel</li><li>PHP</li><li>MySQL</li><li>Flutter</li><li>Dart</li><li>REST APIs</li><li>FastAPI</li><li>Python</li><li>Kotlin</li><li>Firebase</li><li>Bloc</li><li>Stripe</li><li>SSLCommerz</li><li>Bank POS</li><li>Play Console</li><li>App Store Connect</li>
+      </ul>
+    </div>
 
     <!-- About -->
     <section class="section" id="about">
       <div class="container">
         <p class="eyebrow">About</p>
-        <h2>Software engineer, backend first</h2>
+        <h2>Software engineer, <span class="grad">backend first</span></h2>
         <div class="about-grid">
           <div>
-            <p>I am a software engineer at <strong>Fronture Technologies Ltd.</strong> in Dhaka, working on the Quickly Services product suite since July 2024. Most of my work is the Laravel/PHP backend and REST APIs for restaurant and retail systems, plus the Flutter apps that run on top of them — POS, kitchen display, and backoffice.</p>
-            <p>I studied computer science at Jahangirnagar University (B.Sc. 2019–2024, M.Sc. 2024–2025). I also published a paper on fake-news diffusion at IEEE SPICSCON 2024. I like work where the software is used every day by real businesses — orders, payments, stock, and bills that have to be right.</p>
+            <p>I am a software engineer at <strong>Fronture Technologies Ltd.</strong> in Dhaka, working on the Quickly Services product suite since July 2024. Most of my work is the <strong>Laravel/PHP backend and REST APIs</strong> for restaurant and retail systems, plus the <strong>Flutter apps</strong> that run on top of them: POS, kitchen display, backoffice and inventory.</p>
+            <p>I studied computer science at Jahangirnagar University, competed at the ICPC Asia Dhaka Regional, and published a paper on fake-news diffusion at IEEE SPICSCON 2024. I like work where the software is used every day by real businesses: orders, payments, stock and bills that have to be right.</p>
             <ul class="fact-list">
-              <li><strong>Based in:</strong> Savar, Dhaka, Bangladesh (GMT+6)</li>
-              <li><strong>Work:</strong> Software Engineer — Mobile &amp; Backend, Fronture Technologies Ltd.</li>
-              <li><strong>Education:</strong> M.Sc. CSE, Jahangirnagar University — CGPA 3.50 / 4.00</li>
-              <li><strong>Also:</strong> B.Sc. CSE, Jahangirnagar University — CGPA 3.62 / 4.00</li>
-              <li><strong>Paper:</strong> “Modeling the Sharing and Diffusion of Fake News”, IEEE SPICSCON 2024</li>
+              <li class="glass"><strong>Based in</strong>Savar, Dhaka, Bangladesh (GMT+6)</li>
+              <li class="glass"><strong>Work</strong>Software Engineer, Fronture Technologies</li>
+              <li class="glass"><strong>Education</strong>M.Sc. &amp; B.Sc. CSE, Jahangirnagar University</li>
+              <li class="glass"><strong>Research</strong>IEEE SPICSCON 2024 author</li>
             </ul>
           </div>
-          <picture><source type="image/webp" srcset="assets/img/my-profile-img-480.webp 480w, assets/img/my-profile-img.webp 640w" sizes="(max-width: 640px) 480px, 800px"><img class="profile-img" src="assets/img/my-profile-img.jpg" alt="Portrait of Ahsan Habib Rasel" width="640" height="639" loading="lazy"></picture>
+          <div class="about-photo">
+            <picture><source type="image/webp" srcset="assets/img/my-profile-img-480.webp 480w, assets/img/my-profile-img.webp 640w" sizes="(max-width: 640px) 260px, 300px"><img class="profile-img" src="assets/img/my-profile-img.jpg" alt="Portrait of Ahsan Habib Rasel" width="640" height="639" loading="lazy"></picture>
+          </div>
         </div>
       </div>
     </section>
@@ -125,43 +175,221 @@
     <section class="section" id="experience">
       <div class="container">
         <p class="eyebrow">Experience</p>
-        <h2>What I do at Fronture</h2>
-        <div class="job">
-          <h3>Software Engineer — Mobile &amp; Backend</h3>
-          <p class="meta">Fronture Technologies Ltd., Dhaka · July 2024 – Present</p>
-          <div class="timeline">
-            <div class="tl-item">
-              <h4>RestroGreen ERP</h4>
+        <h2>What I do at <span class="grad">Fronture</span></h2>
+        <p class="lead">I build the APIs, portal and apps behind RestroGreen, a multi-tenant restaurant ERP, and work on its sister products.</p>
+        <div class="exp">
+          <aside class="glass exp-side">
+            <div class="company"><div class="mark" aria-hidden="true">F</div><div><h3>Software Engineer</h3><div class="sub">Mobile &amp; Backend</div></div></div>
+            <ul class="meta">
+              <li><svg aria-hidden="true"><use href="#i-org"/></svg>Fronture Technologies Ltd.</li>
+              <li><svg aria-hidden="true"><use href="#i-pin"/></svg>Dhaka, Bangladesh</li>
+              <li><svg aria-hidden="true"><use href="#i-cal"/></svg>July 2024 – Present</li>
+            </ul>
+            <span class="now">● current role</span>
+          </aside>
+          <div class="wins">
+            <article class="glass win">
+              <div class="ico" style="color:#34d399"><svg aria-hidden="true"><use href="#i-code"/></svg></div>
+              <h3>RestroGreen APIs &amp; Business Portal</h3>
               <ul>
-                <!-- TODO(Rasel): add real number — orders/day the POS handles -->
-                <li>Built the <strong>Laravel</strong> REST APIs and Business Portal for <strong>RestroGreen</strong>, a multi-tenant restaurant ERP used by 500+ restaurants. My APIs power the POS, kitchen display, and backoffice apps.</li>
-                <li>Built the Inventory, Accounting, CRM, and HRM modules in <strong>Laravel/PHP</strong>.</li>
+                <li>Built the <strong>Laravel</strong> REST APIs and Business Portal for a multi-tenant ERP used by <strong>500+ restaurants</strong>. My APIs power the POS, KDS and Backoffice apps.</li>
+                <li><strong>554 commits</strong> in ROM_Web, the main RestroGreen codebase.</li>
               </ul>
-            </div>
-            <div class="tl-item">
-              <h4>Payments &amp; hardware</h4>
+            </article>
+            <article class="glass win">
+              <div class="ico" style="color:#22d3ee"><svg aria-hidden="true"><use href="#i-db"/></svg></div>
+              <h3>ERP modules &amp; data</h3>
               <ul>
-                <!-- TODO(Rasel): add real number — payment volume or transactions/day through the POS -->
-                <li>Integrated <strong>Stripe, SSLCommerz, and bank POS terminals (EBL, City Bank)</strong> with the POS for card and digital payments.</li>
-                <li>Added <strong>Bluetooth LE printing</strong> to the Android POS with the <strong>HPRT ESC SDK</strong>, and fixed <strong>Android 7.0 HTTPS login</strong> with ProviderInstaller and a bundled ISRG Root X1 certificate.</li>
+                <li>Built the <strong>Inventory, Accounting, CRM and HRM</strong> modules in Laravel/PHP.</li>
+                <li>Designed MySQL schemas and made slow queries fast. Built REST APIs with <strong>FastAPI</strong> in one project.</li>
               </ul>
-            </div>
-            <div class="tl-item">
-              <h4>Mobile apps</h4>
+            </article>
+            <article class="glass win">
+              <div class="ico" style="color:#fbbf24"><svg aria-hidden="true"><use href="#i-card"/></svg></div>
+              <h3>Payments &amp; hardware</h3>
               <ul>
-                <!-- TODO(Rasel): add real number — OneOffice downloads or active users, if known -->
-                <li>Built <strong>OneOffice CRM</strong> with <strong>Flutter</strong> and <strong>Laravel</strong> (leads, clients, tasks, invoices) — live on the Play Store and App Store.</li>
+                <li>Integrated <strong>Stripe, SSLCommerz and bank POS terminals (EBL, City Bank)</strong> for card and digital payments.</li>
+                <li>Added <strong>Bluetooth LE printing</strong> (HPRT ESC SDK) and fixed <strong>Android 7.0 HTTPS login</strong>.</li>
               </ul>
-            </div>
-            <div class="tl-item">
-              <h4>Other products</h4>
+            </article>
+            <article class="glass win">
+              <div class="ico" style="color:#a78bfa"><svg aria-hidden="true"><use href="#i-mob"/></svg></div>
+              <h3>Flutter apps, store to store</h3>
               <ul>
-                <!-- TODO(Rasel): add real number — time saved by CourtSync automation, if known -->
-                <li>Worked on <strong>RetailLife</strong> retail ERP and <strong>CourtSync</strong> food-court software (commissions, rent, service-charge automation).</li>
-                <li>Wrote <strong>554 commits in ROM_Web</strong>, the main RestroGreen codebase, plus 166 in Supplier Hub.</li>
+                <li>Built the <strong>POS, KDS, Backoffice and Inventory</strong> apps, and led <strong>OneOffice CRM</strong> (Flutter + Laravel).</li>
+                <li>Worked on <strong>RetailLife</strong> and <strong>CourtSync</strong>, plus 166 commits in Supplier Hub. Released through Play Console and App Store Connect.</li>
               </ul>
+            </article>
+            <div class="glass arch">
+              <div class="arch-head"><h3>How the RestroGreen platform fits together</h3><ul class="tags" style="margin:0"><li>Laravel</li><li>MySQL</li><li>Flutter</li></ul></div>
+              <div class="arch-flow">
+                <ul class="arch-col">
+                  <li class="node">💳 Stripe · SSLCommerz</li>
+                  <li class="node">🏦 EBL / City Bank POS</li>
+                  <li class="node">🌐 Business Portal</li>
+                </ul>
+                <div class="wire" aria-hidden="true"></div>
+                <div class="core">
+                  <b>RestroGreen API</b><small>multi-tenant · REST · MySQL</small>
+                  <ul class="tags"><li>Inventory</li><li>Accounting</li><li>CRM</li><li>HRM</li></ul>
+                </div>
+                <div class="wire" aria-hidden="true"></div>
+                <ul class="arch-col">
+                  <li class="node"><img src="assets/img/apps/pos-icon.webp" alt="" width="26" height="26" loading="lazy">POS app</li>
+                  <li class="node"><img src="assets/img/apps/kds-icon.webp" alt="" width="26" height="26" loading="lazy">Kitchen display</li>
+                  <li class="node"><img src="assets/img/apps/backoffice-icon.webp" alt="" width="26" height="26" loading="lazy">Backoffice</li>
+                  <li class="node"><img src="assets/img/apps/inventory-icon.webp" alt="" width="26" height="26" loading="lazy">Inventory</li>
+                </ul>
+              </div>
             </div>
           </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Shipped apps -->
+    <section class="section" id="apps">
+      <div class="container">
+        <p class="eyebrow">Shipped apps</p>
+        <h2>Live on <span class="grad">Google Play</span> &amp; the <span class="grad">App Store</span></h2>
+        <p class="lead">Six production apps I built or worked on. Pick one to look around, and tap a screenshot to see it full size.</p>
+        <div class="app-tabs" id="app-tabs" role="tablist" aria-label="Apps" hidden>
+          <button type="button" class="app-tab" role="tab" id="tab-pos" aria-controls="panel-pos" aria-selected="true" style="--app:#14b8a6"><img src="assets/img/apps/pos-icon.webp" alt="" width="32" height="32">POS</button>
+          <button type="button" class="app-tab" role="tab" id="tab-kds" aria-controls="panel-kds" aria-selected="false" style="--app:#2dd4bf"><img src="assets/img/apps/kds-icon.webp" alt="" width="32" height="32">KDS</button>
+          <button type="button" class="app-tab" role="tab" id="tab-backoffice" aria-controls="panel-backoffice" aria-selected="false" style="--app:#34d399"><img src="assets/img/apps/backoffice-icon.webp" alt="" width="32" height="32">BackOffice</button>
+          <button type="button" class="app-tab" role="tab" id="tab-inventory" aria-controls="panel-inventory" aria-selected="false" style="--app:#4ade80"><img src="assets/img/apps/inventory-icon.webp" alt="" width="32" height="32">Inventory</button>
+          <button type="button" class="app-tab" role="tab" id="tab-oneoffice" aria-controls="panel-oneoffice" aria-selected="false" style="--app:#a78bfa"><img src="assets/img/apps/oneoffice-icon.webp" alt="" width="32" height="32">OneOffice CRM</button>
+          <button type="button" class="app-tab" role="tab" id="tab-retaillife" aria-controls="panel-retaillife" aria-selected="false" style="--app:#38bdf8"><img src="assets/img/apps/retaillife-icon.webp" alt="" width="32" height="32">RetailLife</button>
+        </div>
+        <article class="glass app-panel" id="panel-pos" role="tabpanel" aria-labelledby="tab-pos" style="--app:#14b8a6">
+          <div class="app-info">
+            <div class="app-head"><img src="assets/img/apps/pos-icon.webp" alt="RestroGreen POS app icon" width="68" height="68" loading="lazy"><div><div class="app-kind">Waiter app · Flutter</div><h3>RestroGreen POS</h3></div></div>
+            <p class="app-desc">Restaurant POS and billing app for restaurants, cafes, fast food shops and food courts. Waiters take the order at the table and it goes straight to the kitchen.</p>
+            <ul class="feats"><li>Dine-in, takeaway, delivery and online orders in one place</li><li>Table layouts and KOT tokens, synced live to the kitchen</li><li>Card and digital payments through bank POS terminals</li></ul>
+            <ul class="tags"><li>Flutter</li><li>REST API</li><li>Payments</li><li>BLE printing</li></ul>
+            <div class="stores"><a class="store" href="https://play.google.com/store/apps/details?id=com.quicklyservices.restaurants" target="_blank" rel="noopener" aria-label="RestroGreen POS on Google Play"><svg aria-hidden="true"><use href="#i-play"/></svg><span><small>GET IT ON</small><b>Google Play</b></span></a></div>
+          </div>
+          <div class="app-shots-wrap">
+            <button type="button" class="arrow l" aria-label="Previous RestroGreen POS screenshots" hidden><svg aria-hidden="true"><use href="#i-l"/></svg></button>
+            <ul class="app-shots" aria-label="RestroGreen POS screenshots">
+              <li><button type="button" class="shot" data-lightbox="pos" data-caption="RestroGreen POS" aria-label="View RestroGreen POS screenshot 1 of 6"><img src="assets/img/apps/pos-1.webp" alt="RestroGreen POS screenshot 1" width="540" height="960" loading="lazy" decoding="async"></button></li>
+              <li><button type="button" class="shot" data-lightbox="pos" data-caption="RestroGreen POS" aria-label="View RestroGreen POS screenshot 2 of 6"><img src="assets/img/apps/pos-2.webp" alt="RestroGreen POS screenshot 2" width="540" height="960" loading="lazy" decoding="async"></button></li>
+              <li><button type="button" class="shot" data-lightbox="pos" data-caption="RestroGreen POS" aria-label="View RestroGreen POS screenshot 3 of 6"><img src="assets/img/apps/pos-3.webp" alt="RestroGreen POS screenshot 3" width="540" height="960" loading="lazy" decoding="async"></button></li>
+              <li><button type="button" class="shot" data-lightbox="pos" data-caption="RestroGreen POS" aria-label="View RestroGreen POS screenshot 4 of 6"><img src="assets/img/apps/pos-4.webp" alt="RestroGreen POS screenshot 4" width="540" height="960" loading="lazy" decoding="async"></button></li>
+              <li><button type="button" class="shot" data-lightbox="pos" data-caption="RestroGreen POS" aria-label="View RestroGreen POS screenshot 5 of 6"><img src="assets/img/apps/pos-5.webp" alt="RestroGreen POS screenshot 5" width="540" height="960" loading="lazy" decoding="async"></button></li>
+              <li><button type="button" class="shot" data-lightbox="pos" data-caption="RestroGreen POS" aria-label="View RestroGreen POS screenshot 6 of 6"><img src="assets/img/apps/pos-6.webp" alt="RestroGreen POS screenshot 6" width="540" height="960" loading="lazy" decoding="async"></button></li>
+            </ul>
+            <button type="button" class="arrow r" aria-label="Next RestroGreen POS screenshots" hidden><svg aria-hidden="true"><use href="#i-r"/></svg></button>
+          </div>
+        </article>
+        <article class="glass app-panel" id="panel-kds" role="tabpanel" aria-labelledby="tab-kds" style="--app:#2dd4bf">
+          <div class="app-info">
+            <div class="app-head"><img src="assets/img/apps/kds-icon.webp" alt="RestroGreen KDS app icon" width="68" height="68" loading="lazy"><div><div class="app-kind">Kitchen display · Flutter</div><h3>RestroGreen KDS</h3></div></div>
+            <p class="app-desc">Kitchen display connected to the POS. Orders reach the kitchen automatically, so there are no handwritten tickets to lose.</p>
+            <ul class="feats"><li>Instant notification for new orders</li><li>Order status from accepted to ready</li><li>Fewer mistakes between waiters and the kitchen</li></ul>
+            <ul class="tags"><li>Flutter</li><li>FCM</li><li>Real-time</li></ul>
+            <div class="stores"><a class="store" href="https://play.google.com/store/apps/details?id=com.quicklyservices.restaurant.quickly_kds" target="_blank" rel="noopener" aria-label="RestroGreen KDS on Google Play"><svg aria-hidden="true"><use href="#i-play"/></svg><span><small>GET IT ON</small><b>Google Play</b></span></a></div>
+          </div>
+          <div class="app-shots-wrap">
+            <button type="button" class="arrow l" aria-label="Previous RestroGreen KDS screenshots" hidden><svg aria-hidden="true"><use href="#i-l"/></svg></button>
+            <ul class="app-shots" aria-label="RestroGreen KDS screenshots">
+              <li><button type="button" class="shot" data-lightbox="kds" data-caption="RestroGreen KDS" aria-label="View RestroGreen KDS screenshot 1 of 6"><img src="assets/img/apps/kds-1.webp" alt="RestroGreen KDS screenshot 1" width="540" height="960" loading="lazy" decoding="async"></button></li>
+              <li><button type="button" class="shot" data-lightbox="kds" data-caption="RestroGreen KDS" aria-label="View RestroGreen KDS screenshot 2 of 6"><img src="assets/img/apps/kds-2.webp" alt="RestroGreen KDS screenshot 2" width="540" height="960" loading="lazy" decoding="async"></button></li>
+              <li><button type="button" class="shot" data-lightbox="kds" data-caption="RestroGreen KDS" aria-label="View RestroGreen KDS screenshot 3 of 6"><img src="assets/img/apps/kds-3.webp" alt="RestroGreen KDS screenshot 3" width="540" height="960" loading="lazy" decoding="async"></button></li>
+              <li><button type="button" class="shot" data-lightbox="kds" data-caption="RestroGreen KDS" aria-label="View RestroGreen KDS screenshot 4 of 6"><img src="assets/img/apps/kds-4.webp" alt="RestroGreen KDS screenshot 4" width="540" height="960" loading="lazy" decoding="async"></button></li>
+              <li><button type="button" class="shot" data-lightbox="kds" data-caption="RestroGreen KDS" aria-label="View RestroGreen KDS screenshot 5 of 6"><img src="assets/img/apps/kds-5.webp" alt="RestroGreen KDS screenshot 5" width="540" height="960" loading="lazy" decoding="async"></button></li>
+              <li><button type="button" class="shot" data-lightbox="kds" data-caption="RestroGreen KDS" aria-label="View RestroGreen KDS screenshot 6 of 6"><img src="assets/img/apps/kds-6.webp" alt="RestroGreen KDS screenshot 6" width="540" height="960" loading="lazy" decoding="async"></button></li>
+            </ul>
+            <button type="button" class="arrow r" aria-label="Next RestroGreen KDS screenshots" hidden><svg aria-hidden="true"><use href="#i-r"/></svg></button>
+          </div>
+        </article>
+        <article class="glass app-panel" id="panel-backoffice" role="tabpanel" aria-labelledby="tab-backoffice" style="--app:#34d399">
+          <div class="app-info">
+            <div class="app-head"><img src="assets/img/apps/backoffice-icon.webp" alt="RestroGreen BackOffice app icon" width="68" height="68" loading="lazy"><div><div class="app-kind">Owner app · Flutter</div><h3>RestroGreen BackOffice</h3></div></div>
+            <p class="app-desc">The owner app: sales, active sessions, order history, dishes, customers and kitchen performance, in real time.</p>
+            <ul class="feats"><li>Sales reports and profit dashboards</li><li>Built for multi-outlet chains and cloud kitchens</li><li>Runs on the Laravel ERP APIs I built</li></ul>
+            <ul class="tags"><li>Flutter</li><li>Laravel API</li><li>Reports</li></ul>
+            <div class="stores"><a class="store" href="https://play.google.com/store/apps/details?id=com.quicklyservices.restaurants.merchant" target="_blank" rel="noopener" aria-label="RestroGreen BackOffice on Google Play"><svg aria-hidden="true"><use href="#i-play"/></svg><span><small>GET IT ON</small><b>Google Play</b></span></a><a class="store" href="https://apps.apple.com/us/app/restrogreen-backoffice/id1549544537" target="_blank" rel="noopener" aria-label="RestroGreen BackOffice on the App Store"><svg aria-hidden="true"><use href="#i-apple"/></svg><span><small>Download on the</small><b>App Store</b></span></a></div>
+          </div>
+          <div class="app-shots-wrap">
+            <button type="button" class="arrow l" aria-label="Previous RestroGreen BackOffice screenshots" hidden><svg aria-hidden="true"><use href="#i-l"/></svg></button>
+            <ul class="app-shots" aria-label="RestroGreen BackOffice screenshots">
+              <li><button type="button" class="shot" data-lightbox="backoffice" data-caption="RestroGreen BackOffice" aria-label="View RestroGreen BackOffice screenshot 1 of 6"><img src="assets/img/apps/backoffice-1.webp" alt="RestroGreen BackOffice screenshot 1" width="540" height="960" loading="lazy" decoding="async"></button></li>
+              <li><button type="button" class="shot" data-lightbox="backoffice" data-caption="RestroGreen BackOffice" aria-label="View RestroGreen BackOffice screenshot 2 of 6"><img src="assets/img/apps/backoffice-2.webp" alt="RestroGreen BackOffice screenshot 2" width="540" height="960" loading="lazy" decoding="async"></button></li>
+              <li><button type="button" class="shot" data-lightbox="backoffice" data-caption="RestroGreen BackOffice" aria-label="View RestroGreen BackOffice screenshot 3 of 6"><img src="assets/img/apps/backoffice-3.webp" alt="RestroGreen BackOffice screenshot 3" width="540" height="960" loading="lazy" decoding="async"></button></li>
+              <li><button type="button" class="shot" data-lightbox="backoffice" data-caption="RestroGreen BackOffice" aria-label="View RestroGreen BackOffice screenshot 4 of 6"><img src="assets/img/apps/backoffice-4.webp" alt="RestroGreen BackOffice screenshot 4" width="540" height="960" loading="lazy" decoding="async"></button></li>
+              <li><button type="button" class="shot" data-lightbox="backoffice" data-caption="RestroGreen BackOffice" aria-label="View RestroGreen BackOffice screenshot 5 of 6"><img src="assets/img/apps/backoffice-5.webp" alt="RestroGreen BackOffice screenshot 5" width="540" height="960" loading="lazy" decoding="async"></button></li>
+              <li><button type="button" class="shot" data-lightbox="backoffice" data-caption="RestroGreen BackOffice" aria-label="View RestroGreen BackOffice screenshot 6 of 6"><img src="assets/img/apps/backoffice-6.webp" alt="RestroGreen BackOffice screenshot 6" width="540" height="960" loading="lazy" decoding="async"></button></li>
+            </ul>
+            <button type="button" class="arrow r" aria-label="Next RestroGreen BackOffice screenshots" hidden><svg aria-hidden="true"><use href="#i-r"/></svg></button>
+          </div>
+        </article>
+        <article class="glass app-panel" id="panel-inventory" role="tabpanel" aria-labelledby="tab-inventory" style="--app:#4ade80">
+          <div class="app-info">
+            <div class="app-head"><img src="assets/img/apps/inventory-icon.webp" alt="RestroGreen Inventory app icon" width="68" height="68" loading="lazy"><div><div class="app-kind">Stock management · Flutter</div><h3>RestroGreen Inventory</h3></div></div>
+            <p class="app-desc">Stock and ingredient management: staff track stock levels, usage, wastage and purchases, synced in real time with the Business Portal.</p>
+            <ul class="feats"><li>Real-time stock levels and usage</li><li>Wastage logging and purchases</li><li>Backed by the Inventory and Accounting modules I built</li></ul>
+            <ul class="tags"><li>Flutter</li><li>MySQL</li><li>Inventory</li></ul>
+            <div class="stores"><a class="store" href="https://play.google.com/store/apps/details?id=com.quicklyservices.restaurant.inventory" target="_blank" rel="noopener" aria-label="RestroGreen Inventory on Google Play"><svg aria-hidden="true"><use href="#i-play"/></svg><span><small>GET IT ON</small><b>Google Play</b></span></a></div>
+          </div>
+          <div class="app-shots-wrap">
+            <button type="button" class="arrow l" aria-label="Previous RestroGreen Inventory screenshots" hidden><svg aria-hidden="true"><use href="#i-l"/></svg></button>
+            <ul class="app-shots" aria-label="RestroGreen Inventory screenshots">
+              <li><button type="button" class="shot" data-lightbox="inventory" data-caption="RestroGreen Inventory" aria-label="View RestroGreen Inventory screenshot 1 of 6"><img src="assets/img/apps/inventory-1.webp" alt="RestroGreen Inventory screenshot 1" width="540" height="960" loading="lazy" decoding="async"></button></li>
+              <li><button type="button" class="shot" data-lightbox="inventory" data-caption="RestroGreen Inventory" aria-label="View RestroGreen Inventory screenshot 2 of 6"><img src="assets/img/apps/inventory-2.webp" alt="RestroGreen Inventory screenshot 2" width="540" height="960" loading="lazy" decoding="async"></button></li>
+              <li><button type="button" class="shot" data-lightbox="inventory" data-caption="RestroGreen Inventory" aria-label="View RestroGreen Inventory screenshot 3 of 6"><img src="assets/img/apps/inventory-3.webp" alt="RestroGreen Inventory screenshot 3" width="540" height="960" loading="lazy" decoding="async"></button></li>
+              <li><button type="button" class="shot" data-lightbox="inventory" data-caption="RestroGreen Inventory" aria-label="View RestroGreen Inventory screenshot 4 of 6"><img src="assets/img/apps/inventory-4.webp" alt="RestroGreen Inventory screenshot 4" width="540" height="960" loading="lazy" decoding="async"></button></li>
+              <li><button type="button" class="shot" data-lightbox="inventory" data-caption="RestroGreen Inventory" aria-label="View RestroGreen Inventory screenshot 5 of 6"><img src="assets/img/apps/inventory-5.webp" alt="RestroGreen Inventory screenshot 5" width="540" height="960" loading="lazy" decoding="async"></button></li>
+              <li><button type="button" class="shot" data-lightbox="inventory" data-caption="RestroGreen Inventory" aria-label="View RestroGreen Inventory screenshot 6 of 6"><img src="assets/img/apps/inventory-6.webp" alt="RestroGreen Inventory screenshot 6" width="540" height="960" loading="lazy" decoding="async"></button></li>
+            </ul>
+            <button type="button" class="arrow r" aria-label="Next RestroGreen Inventory screenshots" hidden><svg aria-hidden="true"><use href="#i-r"/></svg></button>
+          </div>
+        </article>
+        <article class="glass app-panel" id="panel-oneoffice" role="tabpanel" aria-labelledby="tab-oneoffice" style="--app:#a78bfa">
+          <div class="app-info">
+            <div class="app-head"><img src="assets/img/apps/oneoffice-icon.webp" alt="OneOffice CRM app icon" width="68" height="68" loading="lazy"><div><div class="app-kind">I led this · Flutter + Laravel</div><h3>OneOffice CRM</h3></div></div>
+            <p class="app-desc">A CRM for leads, clients, tasks and invoices, kept in live sync with the OneOffice web portal. I led the project.</p>
+            <ul class="feats"><li>Leads, clients and contacts pipeline</li><li>To-dos, calls, meetings and emails</li><li>Invoices with live sync to the web portal</li></ul>
+            <ul class="tags"><li>Flutter</li><li>Laravel</li><li>MySQL</li><li>Team lead</li></ul>
+            <div class="stores"><a class="store" href="https://play.google.com/store/apps/details?id=com.oneoffice.crm" target="_blank" rel="noopener" aria-label="OneOffice CRM on Google Play"><svg aria-hidden="true"><use href="#i-play"/></svg><span><small>GET IT ON</small><b>Google Play</b></span></a><a class="store" href="https://apps.apple.com/us/app/oneoffice-crm/id6754453185" target="_blank" rel="noopener" aria-label="OneOffice CRM on the App Store"><svg aria-hidden="true"><use href="#i-apple"/></svg><span><small>Download on the</small><b>App Store</b></span></a></div>
+          </div>
+          <div class="app-shots-wrap">
+            <button type="button" class="arrow l" aria-label="Previous OneOffice CRM screenshots" hidden><svg aria-hidden="true"><use href="#i-l"/></svg></button>
+            <ul class="app-shots" aria-label="OneOffice CRM screenshots">
+              <li><button type="button" class="shot" data-lightbox="oneoffice" data-caption="OneOffice CRM" aria-label="View OneOffice CRM screenshot 1 of 6"><img src="assets/img/apps/oneoffice-1.webp" alt="OneOffice CRM screenshot 1" width="540" height="960" loading="lazy" decoding="async"></button></li>
+              <li><button type="button" class="shot" data-lightbox="oneoffice" data-caption="OneOffice CRM" aria-label="View OneOffice CRM screenshot 2 of 6"><img src="assets/img/apps/oneoffice-2.webp" alt="OneOffice CRM screenshot 2" width="540" height="960" loading="lazy" decoding="async"></button></li>
+              <li><button type="button" class="shot" data-lightbox="oneoffice" data-caption="OneOffice CRM" aria-label="View OneOffice CRM screenshot 3 of 6"><img src="assets/img/apps/oneoffice-3.webp" alt="OneOffice CRM screenshot 3" width="540" height="960" loading="lazy" decoding="async"></button></li>
+              <li><button type="button" class="shot" data-lightbox="oneoffice" data-caption="OneOffice CRM" aria-label="View OneOffice CRM screenshot 4 of 6"><img src="assets/img/apps/oneoffice-4.webp" alt="OneOffice CRM screenshot 4" width="540" height="960" loading="lazy" decoding="async"></button></li>
+              <li><button type="button" class="shot" data-lightbox="oneoffice" data-caption="OneOffice CRM" aria-label="View OneOffice CRM screenshot 5 of 6"><img src="assets/img/apps/oneoffice-5.webp" alt="OneOffice CRM screenshot 5" width="540" height="960" loading="lazy" decoding="async"></button></li>
+              <li><button type="button" class="shot" data-lightbox="oneoffice" data-caption="OneOffice CRM" aria-label="View OneOffice CRM screenshot 6 of 6"><img src="assets/img/apps/oneoffice-6.webp" alt="OneOffice CRM screenshot 6" width="540" height="960" loading="lazy" decoding="async"></button></li>
+            </ul>
+            <button type="button" class="arrow r" aria-label="Next OneOffice CRM screenshots" hidden><svg aria-hidden="true"><use href="#i-r"/></svg></button>
+          </div>
+        </article>
+        <article class="glass app-panel" id="panel-retaillife" role="tabpanel" aria-labelledby="tab-retaillife" style="--app:#38bdf8">
+          <div class="app-info">
+            <div class="app-head"><img src="assets/img/apps/retaillife-icon.webp" alt="RetailLife POS app icon" width="68" height="68" loading="lazy"><div><div class="app-kind">Retail ERP · Flutter</div><h3>RetailLife POS</h3></div></div>
+            <p class="app-desc">Mobile billing for fashion and lifestyle retail: products, sales, customer data and printed bills, synced with the RetailLife Business Portal.</p>
+            <ul class="feats"><li>VAT-ready POS with barcode scanning</li><li>Stock across many outlets</li><li>Companion BackOffice app on iOS</li></ul>
+            <ul class="tags"><li>Flutter</li><li>Barcode</li><li>Retail ERP</li></ul>
+            <div class="stores"><a class="store" href="https://play.google.com/store/apps/details?id=com.quicklyservices.retaillife" target="_blank" rel="noopener" aria-label="RetailLife POS on Google Play"><svg aria-hidden="true"><use href="#i-play"/></svg><span><small>GET IT ON</small><b>Google Play</b></span></a><a class="store" href="https://apps.apple.com/ca/app/retaillife-backoffice/id6749298782" target="_blank" rel="noopener" aria-label="RetailLife POS on the App Store"><svg aria-hidden="true"><use href="#i-apple"/></svg><span><small>Download on the</small><b>App Store</b></span></a></div>
+          </div>
+          <div class="app-shots-wrap">
+            <button type="button" class="arrow l" aria-label="Previous RetailLife POS screenshots" hidden><svg aria-hidden="true"><use href="#i-l"/></svg></button>
+            <ul class="app-shots" aria-label="RetailLife POS screenshots">
+              <li><button type="button" class="shot" data-lightbox="retaillife" data-caption="RetailLife POS" aria-label="View RetailLife POS screenshot 1 of 6"><img src="assets/img/apps/retaillife-1.webp" alt="RetailLife POS screenshot 1" width="540" height="960" loading="lazy" decoding="async"></button></li>
+              <li><button type="button" class="shot" data-lightbox="retaillife" data-caption="RetailLife POS" aria-label="View RetailLife POS screenshot 2 of 6"><img src="assets/img/apps/retaillife-2.webp" alt="RetailLife POS screenshot 2" width="540" height="960" loading="lazy" decoding="async"></button></li>
+              <li><button type="button" class="shot" data-lightbox="retaillife" data-caption="RetailLife POS" aria-label="View RetailLife POS screenshot 3 of 6"><img src="assets/img/apps/retaillife-3.webp" alt="RetailLife POS screenshot 3" width="540" height="960" loading="lazy" decoding="async"></button></li>
+              <li><button type="button" class="shot" data-lightbox="retaillife" data-caption="RetailLife POS" aria-label="View RetailLife POS screenshot 4 of 6"><img src="assets/img/apps/retaillife-4.webp" alt="RetailLife POS screenshot 4" width="540" height="960" loading="lazy" decoding="async"></button></li>
+              <li><button type="button" class="shot" data-lightbox="retaillife" data-caption="RetailLife POS" aria-label="View RetailLife POS screenshot 5 of 6"><img src="assets/img/apps/retaillife-5.webp" alt="RetailLife POS screenshot 5" width="540" height="960" loading="lazy" decoding="async"></button></li>
+              <li><button type="button" class="shot" data-lightbox="retaillife" data-caption="RetailLife POS" aria-label="View RetailLife POS screenshot 6 of 6"><img src="assets/img/apps/retaillife-6.webp" alt="RetailLife POS screenshot 6" width="540" height="960" loading="lazy" decoding="async"></button></li>
+            </ul>
+            <button type="button" class="arrow r" aria-label="Next RetailLife POS screenshots" hidden><svg aria-hidden="true"><use href="#i-r"/></svg></button>
+          </div>
+        </article>
+        <div class="more-work">
+          <div class="glass mw"><div class="ico" aria-hidden="true">🍜</div><div><h3>CourtSync</h3><p>Food-court software that automates commission, rent and service charges, with QR ordering.</p></div></div>
+          <div class="glass mw"><div class="ico" aria-hidden="true">📦</div><div><h3>Supplier Hub</h3><p>B2B supplier marketplace in Laravel for restaurants and shops. <a href="project-supplier-hub.html">Read the case study →</a></p></div></div>
         </div>
       </div>
     </section>
@@ -170,8 +398,8 @@
     <section class="section" id="work">
       <div class="container">
         <p class="eyebrow">Work</p>
-        <h2>Projects</h2>
-        <p class="lead">Real work first, then personal projects. Every project below is something I built or helped build — with a link to the code or the store listing.</p>
+        <h2>Projects &amp; <span class="grad">case studies</span></h2>
+        <p class="lead">Real work first, then personal projects. Every project below is something I built or helped build, with a link to the code or the store listing.</p>
         <div class="filters" role="group" aria-label="Filter projects">
           <button class="filter-btn active" data-filter="*" aria-pressed="true">All</button>
           <button class="filter-btn" data-filter="backend" aria-pressed="false">Backend / Web</button>
@@ -180,48 +408,48 @@
         </div>
         <div class="project-grid">
           <article class="card backend mobile phone featured">
-            <picture><source type="image/webp" srcset="assets/img/restrogreen-pos-480.webp 480w, assets/img/restrogreen-pos.webp 685w" sizes="(max-width: 640px) 480px, 800px"><img src="assets/img/restrogreen-pos.jpg" alt="RestroGreen POS app on a phone" width="685" height="1137" loading="lazy"></picture>
+            <picture><source type="image/webp" srcset="assets/img/restrogreen-pos-480.webp 480w, assets/img/restrogreen-pos.webp 685w" sizes="(max-width: 760px) 100vw, 760px"><img src="assets/img/restrogreen-pos.jpg" alt="RestroGreen POS app on a phone" width="685" height="1137" loading="lazy"></picture>
             <div class="card-body">
               <span class="card-tag">Work · Backend + Mobile</span>
               <span class="card-featured">Featured</span>
               <h3><a href="project-restrogreen.html">RestroGreen POS &amp; ERP</a></h3>
-              <p>Laravel REST APIs and Business Portal for a multi-tenant restaurant ERP. POS, kitchen display, inventory, accounting, and payments for 500+ restaurants.</p>
+              <p>Laravel REST APIs and Business Portal for a multi-tenant restaurant ERP. POS, kitchen display, inventory, accounting and payments for 500+ restaurants.</p>
               <ul class="tags"><li>Laravel</li><li>PHP</li><li>MySQL</li><li>Flutter</li></ul>
               <div class="card-links">
-                <a href="project-restrogreen.html">Details →</a>
+                <a href="project-restrogreen.html">Case study →</a>
                 <a href="https://play.google.com/store/apps/details?id=com.quicklyservices.restaurants" target="_blank" rel="noopener">Play Store ↗</a>
               </div>
             </div>
           </article>
 
           <article class="card mobile featured">
-            <picture><source type="image/webp" srcset="assets/img/oneoffice-crm-480.webp 480w, assets/img/oneoffice-crm.webp 1000w" sizes="(max-width: 640px) 480px, 800px"><img src="assets/img/oneoffice-crm.jpg" alt="OneOffice CRM app screens" width="1000" height="562" loading="lazy"></picture>
+            <picture><source type="image/webp" srcset="assets/img/oneoffice-crm-480.webp 480w, assets/img/oneoffice-crm.webp 1000w" sizes="(max-width: 760px) 100vw, 760px"><img src="assets/img/oneoffice-crm.jpg" alt="OneOffice CRM app screens" width="1000" height="562" loading="lazy"></picture>
             <div class="card-body">
               <span class="card-tag">Work · Mobile</span>
-              <span class="card-featured">Featured</span>
+              <span class="card-featured">Featured · I led it</span>
               <h3><a href="project-oneoffice-crm.html">OneOffice CRM</a></h3>
-              <p>Cross-platform CRM app in Flutter with a Laravel backend — leads, clients, tasks, and invoices with live sync. On the Play Store and App Store.</p>
+              <p>Cross-platform CRM app in Flutter with a Laravel backend: leads, clients, tasks and invoices with live sync to the web portal. On the Play Store and App Store.</p>
               <ul class="tags"><li>Flutter</li><li>Laravel</li><li>MySQL</li></ul>
               <div class="card-links">
-                <a href="project-oneoffice-crm.html">Details →</a>
-                <a href="https://play.google.com/store/apps/details?id=com.oneoffice.crm" target="_blank" rel="noopener">Play Store ↗</a>
+                <a href="project-oneoffice-crm.html">Case study →</a>
+                <a href="https://apps.apple.com/us/app/oneoffice-crm/id6754453185" target="_blank" rel="noopener">App Store ↗</a>
               </div>
             </div>
           </article>
 
           <article class="card backend">
-            <picture><source type="image/webp" srcset="assets/img/supplier-hub-480.webp 480w, assets/img/supplier-hub.webp 1000w" sizes="(max-width: 640px) 480px, 800px"><img src="assets/img/supplier-hub.jpg" alt="Supplier Hub web app" width="1000" height="562" loading="lazy"></picture>
+            <picture><source type="image/webp" srcset="assets/img/supplier-hub-480.webp 480w, assets/img/supplier-hub.webp 1000w" sizes="(max-width: 760px) 100vw, 380px"><img src="assets/img/supplier-hub.jpg" alt="Supplier Hub web app" width="1000" height="562" loading="lazy"></picture>
             <div class="card-body">
               <span class="card-tag">Work · Backend / Web</span>
               <h3><a href="project-supplier-hub.html">Supplier Hub</a></h3>
-              <p>B2B supplier marketplace in Laravel — supplier onboarding, ordering, and a shared catalogue for restaurants and shops. 166 of my commits.</p>
+              <p>B2B supplier marketplace in Laravel: supplier onboarding, ordering and a shared catalogue for restaurants and shops. 166 of my commits.</p>
               <ul class="tags"><li>Laravel</li><li>PHP</li><li>MySQL</li></ul>
-              <div class="card-links"><a href="project-supplier-hub.html">Details →</a></div>
+              <div class="card-links"><a href="project-supplier-hub.html">Case study →</a></div>
             </div>
           </article>
 
           <article class="card mobile personal phone">
-            <picture><source type="image/webp" srcset="assets/img/repo-expo-480.webp 480w, assets/img/repo-expo.webp 720w" sizes="(max-width: 640px) 480px, 800px"><img src="assets/img/repo-expo.jpeg" alt="GitHub Repository Explorer app screens" width="720" height="1600" loading="lazy"></picture>
+            <picture><source type="image/webp" srcset="assets/img/repo-expo-480.webp 480w, assets/img/repo-expo.webp 720w" sizes="(max-width: 760px) 100vw, 380px"><img src="assets/img/repo-expo.jpeg" alt="GitHub Repository Explorer app screens" width="720" height="1600" loading="lazy"></picture>
             <div class="card-body">
               <span class="card-tag">Personal · Mobile</span>
               <h3><a href="project-github-repo-explorer.html">GitHub Repository Explorer</a></h3>
@@ -235,7 +463,7 @@
           </article>
 
           <article class="card mobile personal phone">
-            <picture><source type="image/webp" srcset="assets/img/ju-blood-bank-480.webp 480w, assets/img/ju-blood-bank.webp 720w" sizes="(max-width: 640px) 480px, 800px"><img src="assets/img/ju-blood-bank.jpeg" alt="JU Blood Bank app screens" width="720" height="1600" loading="lazy"></picture>
+            <picture><source type="image/webp" srcset="assets/img/ju-blood-bank-480.webp 480w, assets/img/ju-blood-bank.webp 720w" sizes="(max-width: 760px) 100vw, 380px"><img src="assets/img/ju-blood-bank.jpeg" alt="JU Blood Bank app screens" width="720" height="1600" loading="lazy"></picture>
             <div class="card-body">
               <span class="card-tag">Personal · Mobile</span>
               <h3><a href="project-ju-blood-bank.html">JU Blood Bank</a></h3>
@@ -249,7 +477,7 @@
           </article>
 
           <article class="card backend personal">
-            <picture><source type="image/webp" srcset="assets/img/ecommerce-system-480.webp 480w, assets/img/ecommerce-system.webp 1000w" sizes="(max-width: 640px) 480px, 800px"><img src="assets/img/ecommerce-system.jpg" alt="E-Commerce System web app" width="1000" height="562" loading="lazy"></picture>
+            <picture><source type="image/webp" srcset="assets/img/ecommerce-system-480.webp 480w, assets/img/ecommerce-system.webp 1000w" sizes="(max-width: 760px) 100vw, 380px"><img src="assets/img/ecommerce-system.jpg" alt="E-Commerce System web app" width="1000" height="562" loading="lazy"></picture>
             <div class="card-body">
               <span class="card-tag">Personal · Backend / Web</span>
               <span class="card-label">Team project</span>
@@ -265,11 +493,11 @@
           </article>
 
           <article class="card backend personal">
-            <picture><source type="image/webp" srcset="assets/img/hall-seat-management-480.webp 480w, assets/img/hall-seat-management.webp 1000w" sizes="(max-width: 640px) 480px, 800px"><img src="assets/img/hall-seat-management.jpg" alt="Hall Seat Management web app" width="1000" height="522" loading="lazy"></picture>
+            <picture><source type="image/webp" srcset="assets/img/hall-seat-management-480.webp 480w, assets/img/hall-seat-management.webp 1000w" sizes="(max-width: 760px) 100vw, 380px"><img src="assets/img/hall-seat-management.jpg" alt="Hall Seat Management web app" width="1000" height="522" loading="lazy"></picture>
             <div class="card-body">
               <span class="card-tag">Personal · Backend / Web</span>
               <h3><a href="project-hall-seat.html">Hall Seat Management</a></h3>
-              <p>Django web app for university hostel management — room allocation and complaint handling for students.</p>
+              <p>Django web app for university hostel management: room allocation and complaint handling for students.</p>
               <ul class="tags"><li>Django</li><li>Python</li></ul>
               <div class="card-links">
                 <a href="project-hall-seat.html">Details →</a>
@@ -285,90 +513,122 @@
     <section class="section" id="skills">
       <div class="container">
         <p class="eyebrow">Skills</p>
-        <h2>What I work with</h2>
+        <h2>What I <span class="grad">work with</span></h2>
+        <p class="lead">Grouped by how much I use them, so you know what to expect.</p>
         <div class="skills-grid">
-          <div class="skill-group">
-            <h3>Use daily</h3>
+          <div class="glass skill-group">
+            <h3><span class="dot" aria-hidden="true"></span>Use daily</h3>
             <ul class="skill-list">
               <li><a href="project-restrogreen.html"><svg class="skill-icon" width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><rect width="28" height="28" rx="6" fill="#777bb3"/><text x="14" y="18" text-anchor="middle" font-size="9" font-weight="700" fill="#fff">PHP</text></svg><span>PHP</span></a></li>
               <li><a href="project-restrogreen.html"><svg class="skill-icon" width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><rect width="28" height="28" rx="6" fill="#ff2d20"/><text x="14" y="18" text-anchor="middle" font-size="10" font-weight="700" fill="#fff">La</text></svg><span>Laravel</span></a></li>
               <li><a href="project-restrogreen.html"><svg class="skill-icon" width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><rect width="28" height="28" rx="6" fill="#00758f"/><text x="14" y="18" text-anchor="middle" font-size="10" font-weight="700" fill="#fff">My</text></svg><span>MySQL</span></a></li>
-              <li><a href="project-oneoffice-crm.html"><svg class="skill-icon" width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><rect width="28" height="28" rx="6" fill="#02569b"/><text x="14" y="18" text-anchor="middle" font-size="10" font-weight="700" fill="#fff">Fl</text></svg><span>Flutter</span></a></li>
+              <li><a href="project-oneoffice-crm.html"><svg class="skill-icon" width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><rect width="28" height="28" rx="6" fill="#02569b"/><text x="14" y="18" text-anchor="middle" font-size="10" font-weight="700" fill="#fff">Fl</text></svg><span>Flutter &amp; Dart</span></a></li>
               <li><a href="project-restrogreen.html"><svg class="skill-icon" width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><rect width="28" height="28" rx="6" fill="#5ea8ff"/><text x="14" y="18" text-anchor="middle" font-size="9" font-weight="700" fill="#06101f">API</text></svg><span>REST APIs</span></a></li>
             </ul>
           </div>
-          <div class="skill-group">
-            <h3>Comfortable</h3>
+          <div class="glass skill-group">
+            <h3><span class="dot" aria-hidden="true" style="--dot:#22d3ee"></span>Comfortable</h3>
             <ul class="skill-list">
-              <li><a href="project-ju-blood-bank.html"><svg class="skill-icon" width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><rect width="28" height="28" rx="6" fill="#7f52ff"/><text x="14" y="18" text-anchor="middle" font-size="10" font-weight="700" fill="#fff">Ko</text></svg><span>Kotlin</span></a></li>
-              <li><a href="project-ju-blood-bank.html"><svg class="skill-icon" width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><rect width="28" height="28" rx="6" fill="#3ddc84"/><text x="14" y="18" text-anchor="middle" font-size="10" font-weight="700" fill="#10231a">An</text></svg><span>Android SDK</span></a></li>
+              <li><a href="project-ju-blood-bank.html"><svg class="skill-icon" width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><rect width="28" height="28" rx="6" fill="#7f52ff"/><text x="14" y="18" text-anchor="middle" font-size="10" font-weight="700" fill="#fff">Ko</text></svg><span>Kotlin &amp; Android SDK</span></a></li>
+              <li><span class="skill-plain"><svg class="skill-icon" width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><rect width="28" height="28" rx="6" fill="#009688"/><text x="14" y="18" text-anchor="middle" font-size="10" font-weight="700" fill="#fff">Fa</text></svg><span>FastAPI &amp; Python</span></span></li>
               <li><a href="project-ecommerce-system.html"><svg class="skill-icon" width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><rect width="28" height="28" rx="6" fill="#092e20"/><text x="14" y="18" text-anchor="middle" font-size="10" font-weight="700" fill="#fff">Dj</text></svg><span>Django</span></a></li>
               <li><a href="project-ju-blood-bank.html"><svg class="skill-icon" width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><rect width="28" height="28" rx="6" fill="#ffca28"/><text x="14" y="18" text-anchor="middle" font-size="10" font-weight="700" fill="#3d2f00">Fi</text></svg><span>Firebase</span></a></li>
-              <li><span class="skill-plain"><svg class="skill-icon" width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><rect width="28" height="28" rx="6" fill="#44b9e5"/><text x="14" y="18" text-anchor="middle" font-size="10" font-weight="700" fill="#06101f">Bl</text></svg><span>Bloc</span></span></li>
+              <li><span class="skill-plain"><svg class="skill-icon" width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><rect width="28" height="28" rx="6" fill="#44b9e5"/><text x="14" y="18" text-anchor="middle" font-size="10" font-weight="700" fill="#06101f">Bl</text></svg><span>Bloc, Provider, GetX, Riverpod</span></span></li>
             </ul>
           </div>
-          <div class="skill-group">
-            <h3>Learning</h3>
+          <div class="glass skill-group">
+            <h3><span class="dot" aria-hidden="true" style="--dot:#a78bfa"></span>Learning</h3>
             <ul class="skill-list">
               <li><span class="skill-plain"><svg class="skill-icon" width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><rect width="28" height="28" rx="6" fill="#2496ed"/><text x="14" y="18" text-anchor="middle" font-size="10" font-weight="700" fill="#fff">Do</text></svg><span>Docker</span></span></li>
               <li><span class="skill-plain"><svg class="skill-icon" width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><rect width="28" height="28" rx="6" fill="#326ce5"/><text x="14" y="18" text-anchor="middle" font-size="9" font-weight="700" fill="#fff">K8s</text></svg><span>Kubernetes</span></span></li>
               <li><span class="skill-plain"><svg class="skill-icon" width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><rect width="28" height="28" rx="6" fill="#ff9900"/><text x="14" y="18" text-anchor="middle" font-size="9" font-weight="700" fill="#1a1200">AWS</text></svg><span>AWS</span></span></li>
             </ul>
-            <p>Currently learning — not production skills yet.</p>
+            <p>Currently learning, not production skills yet.</p>
           </div>
-          <div class="skill-group toolkit">
-            <h3>Also in my toolkit</h3>
-            <ul class="tags"><li>Python</li><li>FastAPI</li><li>Java</li><li>Dart</li><li>Git</li><li>GitHub</li><li>Postman</li><li>Jira</li><li>Android Studio</li><li>Xcode</li><li>Stripe</li><li>SSLCommerz</li><li>Bank POS terminals</li><li>FCM</li><li>Third-party APIs</li><li>Clean Architecture</li><li>MVVM</li><li>MVC</li><li>SOLID</li></ul>
+          <div class="glass skill-group toolkit">
+            <h3><span class="dot" aria-hidden="true" style="--dot:#fbbf24"></span>Also in my toolkit</h3>
+            <ul class="tags"><li>Java</li><li>Firestore</li><li>FCM</li><li>Hive</li><li>SQLite</li><li>Stripe</li><li>SSLCommerz</li><li>Bank POS terminals</li><li>Bluetooth LE printing</li><li>Third-party APIs</li><li>Clean Architecture</li><li>MVVM</li><li>MVC</li><li>SOLID</li><li>Git</li><li>Postman</li><li>Jira</li><li>Android Studio</li><li>Xcode</li><li>Play Console</li><li>App Store Connect</li><li>AI-assisted development</li></ul>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Education & achievements -->
+    <!-- Competitive programming -->
+    <section class="section" id="problem-solving">
+      <div class="container">
+        <p class="eyebrow">Problem solving</p>
+        <h2>I like <span class="grad">hard problems</span></h2>
+        <p class="lead">Years of contests taught me to think about complexity before writing code. It shows up in the queries I write.</p>
+        <div class="cp">
+          <div class="glass cp-main">
+            <span class="big grad" data-count="2000" data-suffix="+">2,000+</span>
+            <p>algorithmic problems solved across major online judges</p>
+            <div class="rating">
+              <div class="row"><span>Codeforces · <span class="spec">Specialist</span></span><span>max rating <b>1417</b></span></div>
+              <div class="bar" role="img" aria-label="Codeforces max rating 1417 out of a 1600 scale"><i data-width="88.6%"></i></div>
+              <div class="ticks" aria-hidden="true"><span>0</span><span>1200 pupil</span><span>1400 specialist</span><span>1600</span></div>
+              <ul class="tags"><li>Graphs</li><li>DP</li><li>Binary Search</li><li>Segment Trees</li><li>Number Theory</li><li>Greedy</li></ul>
+            </div>
+          </div>
+          <ul class="judges">
+            <li><a class="glass judge" href="https://codeforces.com/profile/Rasel_367" target="_blank" rel="noopener"><span class="jl"><span class="jd" style="background:rgba(31,138,203,.16);color:#3ea6e8">CF</span><span>Codeforces<small>Rasel_367</small></span></span><svg class="ext" aria-hidden="true"><use href="#i-ext"/></svg></a></li>
+            <li><a class="glass judge" href="https://leetcode.com/Rasel_28_367/" target="_blank" rel="noopener"><span class="jl"><span class="jd" style="background:rgba(255,161,22,.16);color:#ffa116">LC</span><span>LeetCode<small>Rasel_28_367</small></span></span><svg class="ext" aria-hidden="true"><use href="#i-ext"/></svg></a></li>
+            <li><a class="glass judge" href="https://www.codechef.com/users/rasel_28_367" target="_blank" rel="noopener"><span class="jl"><span class="jd" style="background:rgba(192,144,104,.16);color:#c09068">CC</span><span>CodeChef<small>rasel_28_367</small></span></span><svg class="ext" aria-hidden="true"><use href="#i-ext"/></svg></a></li>
+            <li><a class="glass judge" href="https://atcoder.jp/users/Rasel_28_367?contestType=algo" target="_blank" rel="noopener"><span class="jl"><span class="jd" style="background:rgba(148,163,184,.16);color:#94a3b8">AC</span><span>AtCoder<small>Rasel_28_367</small></span></span><svg class="ext" aria-hidden="true"><use href="#i-ext"/></svg></a></li>
+            <li><a class="glass judge" href="https://cses.fi/user/27534" target="_blank" rel="noopener"><span class="jl"><span class="jd" style="background:rgba(34,211,238,.16);color:#22d3ee">CS</span><span>CSES<small>27534</small></span></span><svg class="ext" aria-hidden="true"><use href="#i-ext"/></svg></a></li>
+            <li><a class="glass judge" href="https://uhunt.onlinejudge.org/id/1052543" target="_blank" rel="noopener"><span class="jl"><span class="jd" style="background:rgba(248,113,113,.16);color:#f87171">UV</span><span>UVa (uHunt)<small>1052543</small></span></span><svg class="ext" aria-hidden="true"><use href="#i-ext"/></svg></a></li>
+            <li class="wide"><a class="glass judge" href="https://vjudge.net/user/Rasel_28_367" target="_blank" rel="noopener"><span class="jl"><span class="jd" style="background:rgba(167,139,250,.16);color:#a78bfa">VJ</span><span>Vjudge<small>Rasel_28_367</small></span></span><svg class="ext" aria-hidden="true"><use href="#i-ext"/></svg></a></li>
+            <li class="wide"><a class="glass judge" href="https://drive.google.com/file/d/1RJcVEgyIwrMJSgUTKO0H-JPOxI0nByIO/view" target="_blank" rel="noopener"><span class="jl"><span class="jd" style="background:rgba(251,191,36,.16)" aria-hidden="true">🏆</span><span>ICPC Asia Dhaka Regional 2022<small>represented Jahangirnagar University · certificate</small></span></span><svg class="ext" aria-hidden="true"><use href="#i-ext"/></svg></a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Achievements -->
+    <section class="section" id="achievements">
+      <div class="container">
+        <p class="eyebrow">Recognition</p>
+        <h2>Research &amp; <span class="grad">certifications</span></h2>
+        <div class="achieve-strip">
+          <article class="glass achieve-card">
+            <div class="badge" aria-hidden="true">📄</div>
+            <span class="k">IEEE SPICSCON 2024 · Machine learning</span>
+            <span class="achieve-value">“Modeling the Sharing and Diffusion of Fake News”</span>
+            <p>Published paper on how fake news spreads, modelled with machine learning.</p>
+            <a class="lnk" href="https://ieeexplore.ieee.org/document/10940155" target="_blank" rel="noopener">Read on IEEE Xplore ↗</a>
+          </article>
+          <article class="glass achieve-card">
+            <div class="badge" aria-hidden="true">✳️</div>
+            <span class="k">Anthropic · Claude Academy · Oct 2026</span>
+            <span class="achieve-value">Claude Code in Action &amp; Claude 101</span>
+            <p>AI-assisted development for coding, debugging and documentation.</p>
+            <a class="lnk" href="https://academy.claude.com/verify/1484d739c5fbbb5a9a6d817f7d9f6b04" target="_blank" rel="noopener">Verify certificate ↗</a>
+          </article>
+          <article class="glass achieve-card">
+            <div class="badge" aria-hidden="true">🎓</div>
+            <span class="k">Bangladesh Computer Council · Apr 2024</span>
+            <span class="achieve-value">ITEE Fundamental Information Technology Engineer (FE)</span>
+            <p>National certification exam for IT engineers.</p>
+            <a class="lnk" href="https://drive.google.com/file/d/1ZcSht_xrh4OBILYc2zLH5XXrCAQxUPwk/view?usp=drivesdk" target="_blank" rel="noopener">View certificate ↗</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education -->
     <section class="section" id="education">
       <div class="container">
         <p class="eyebrow">Education</p>
-        <h2>Study &amp; recognition</h2>
+        <h2>Jahangirnagar <span class="grad">University</span></h2>
         <div class="edu">
-          <div class="edu-item">
-            <h3>M.Sc. in Computer Science &amp; Engineering</h3>
-            <p>Jahangirnagar University, Dhaka · 2024–2025 · CGPA 3.50 / 4.00</p>
+          <div class="glass edu-item">
+            <div class="ring" data-value="3.50" data-max="4"><svg viewBox="0 0 100 100" aria-hidden="true"><circle class="bgc" cx="50" cy="50" r="40"/><circle class="fg" cx="50" cy="50" r="40" style="stroke-dashoffset:31.4"/></svg><span>3.50<small>/ 4.00</small></span></div>
+            <div><span class="yr">2024 – 2025</span><h3>M.Sc. in Computer Science &amp; Engineering</h3><p>Jahangirnagar University, Dhaka · CGPA 3.50 / 4.00</p></div>
           </div>
-          <div class="edu-item">
-            <h3>B.Sc. in Computer Science &amp; Engineering</h3>
-            <p>Jahangirnagar University, Dhaka · 2019–2024 · CGPA 3.62 / 4.00</p>
+          <div class="glass edu-item">
+            <div class="ring" data-value="3.62" data-max="4"><svg viewBox="0 0 100 100" aria-hidden="true"><circle class="bgc" cx="50" cy="50" r="40"/><circle class="fg" cx="50" cy="50" r="40" style="stroke-dashoffset:23.9"/></svg><span>3.62<small>/ 4.00</small></span></div>
+            <div><span class="yr">2019 – 2024</span><h3>B.Sc. in Computer Science &amp; Engineering</h3><p>Jahangirnagar University, Dhaka · CGPA 3.62 / 4.00</p></div>
           </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Achievements strip -->
-    <section class="section" id="achievements">
-      <div class="container">
-        <p class="eyebrow">Achievements</p>
-        <h2>Recognition</h2>
-        <div class="achieve-strip">
-          <article class="achieve-card">
-            <span class="achieve-value">IEEE SPICSCON 2024</span>
-            <p>“Modeling the Sharing and Diffusion of Fake News” — <a href="https://ieeexplore.ieee.org/document/10940155" target="_blank" rel="noopener">read on IEEE Xplore ↗</a></p>
-          </article>
-          <article class="achieve-card">
-            <span class="achieve-value">1417</span>
-            <p>Codeforces max rating · Specialist</p>
-            <!-- TODO(Rasel): add your Codeforces profile URL -->
-          </article>
-          <article class="achieve-card">
-            <span class="achieve-value">2000+</span>
-            <p>coding problems solved</p>
-          </article>
-          <article class="achieve-card">
-            <span class="achieve-value">ICPC 2022</span>
-            <p>Asia Dhaka Regional programming contest</p>
-          </article>
-          <article class="achieve-card">
-            <span class="achieve-value">ITEE FE</span>
-            <p>Fundamental Information Technology Engineer — Bangladesh Computer Council, April 2024</p>
-          </article>
         </div>
       </div>
     </section>
@@ -414,51 +674,55 @@
     <!-- Contact -->
     <section class="section" id="contact">
       <div class="container">
-        <p class="eyebrow">Contact</p>
-        <h2>Let's talk</h2>
-        <p class="lead">Have a role, a project, or a bug to fix? Send a message — the form below goes straight to my inbox, or email me directly.</p>
-        <div class="contact-grid">
-          <div>
-            <ul class="contact-list">
-              <li><strong>Email</strong><a href="mailto:rasel341313@gmail.com">rasel341313@gmail.com</a> <button type="button" class="copy-email" id="copy-email" data-email="rasel341313@gmail.com">Copy email</button></li>
-              <li><strong>LinkedIn</strong><a href="https://www.linkedin.com/in/rasel3413/" target="_blank" rel="noopener">linkedin.com/in/rasel3413</a></li>
-              <li><strong>GitHub</strong><a href="https://github.com/rasel3413" target="_blank" rel="noopener">github.com/rasel3413</a></li>
-              <!-- TODO(Rasel): do you want your phone number public on this page? Remove the Phone line below if not. -->
-              <li><strong>Phone</strong><a href="tel:+8801879911875">+880 1879-911875</a></li>
-              <li><strong>Location</strong>Savar, Dhaka, Bangladesh (GMT+6)</li>
-            </ul>
-            <p class="contact-note">I work full-time, so I reply in the evenings (Bangladesh time) — usually within a day. For freelance work I take on bug fixes and small builds I can deliver fast.</p>
+        <div class="glass contact-wrap">
+          <p class="eyebrow">Contact</p>
+          <h2>Let's build something <span class="grad">people use</span></h2>
+          <p class="lead">Have a role, a project, or a bug to fix? Send a message: the form goes straight to my inbox. Or email me directly.</p>
+          <div class="contact-grid">
+            <div>
+              <ul class="contact-list">
+                <li><strong>Email</strong><a href="mailto:rasel341313@gmail.com">rasel341313@gmail.com</a> <button type="button" class="copy-email" id="copy-email" data-email="rasel341313@gmail.com">Copy email</button></li>
+                <li><strong>LinkedIn</strong><a href="https://www.linkedin.com/in/rasel3413/" target="_blank" rel="noopener">linkedin.com/in/rasel3413</a></li>
+                <li><strong>GitHub</strong><a href="https://github.com/rasel3413" target="_blank" rel="noopener">github.com/rasel3413</a></li>
+                <!-- TODO(Rasel): do you want your phone number public on this page? Remove the Phone line below if not. -->
+                <li><strong>Phone</strong><a href="tel:+8801879911875">+880 1879-911875</a></li>
+                <li><strong>Location</strong>Savar, Dhaka, Bangladesh (GMT+6)</li>
+              </ul>
+              <p class="contact-note">I work full-time, so I reply in the evenings (Bangladesh time), usually within a day. For freelance work I take on bug fixes and small builds I can deliver fast.</p>
+            </div>
+            <form class="contact-form" action="https://formspree.io/f/xeoagojg" method="POST" novalidate>
+              <div class="row2">
+                <div>
+                  <label for="name">Your name</label>
+                  <input type="text" id="name" name="name" autocomplete="name" required aria-describedby="name-error">
+                  <p class="field-error" id="name-error" hidden></p>
+                </div>
+                <div>
+                  <label for="email">Your email</label>
+                  <input type="email" id="email" name="email" autocomplete="email" required aria-describedby="email-error">
+                  <p class="field-error" id="email-error" hidden></p>
+                </div>
+              </div>
+              <div>
+                <label for="subject">Subject</label>
+                <input type="text" id="subject" name="subject" autocomplete="off" required aria-describedby="subject-error">
+                <p class="field-error" id="subject-error" hidden></p>
+              </div>
+              <div>
+                <label for="message">Message</label>
+                <textarea id="message" name="message" required aria-describedby="message-error"></textarea>
+                <p class="field-error" id="message-error" hidden></p>
+              </div>
+              <!-- Honeypot: humans leave this empty, bots fill it in. -->
+              <div class="hp" aria-hidden="true">
+                <label for="website">Website</label>
+                <input type="text" id="website" name="_gotcha" tabindex="-1" autocomplete="off">
+              </div>
+              <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+              <div><button type="submit" class="btn btn-primary">Send message</button></div>
+              <p class="form-alt">Prefer email? Write to <a href="mailto:rasel341313@gmail.com">rasel341313@gmail.com</a> directly.</p>
+            </form>
           </div>
-          <form class="contact-form" action="https://formspree.io/f/xeoagojg" method="POST" novalidate>
-            <div>
-              <label for="name">Your name</label>
-              <input type="text" id="name" name="name" autocomplete="name" required aria-describedby="name-error">
-              <p class="field-error" id="name-error" hidden></p>
-            </div>
-            <div>
-              <label for="email">Your email</label>
-              <input type="email" id="email" name="email" autocomplete="email" required aria-describedby="email-error">
-              <p class="field-error" id="email-error" hidden></p>
-            </div>
-            <div>
-              <label for="subject">Subject</label>
-              <input type="text" id="subject" name="subject" autocomplete="off" required aria-describedby="subject-error">
-              <p class="field-error" id="subject-error" hidden></p>
-            </div>
-            <div>
-              <label for="message">Message</label>
-              <textarea id="message" name="message" required aria-describedby="message-error"></textarea>
-              <p class="field-error" id="message-error" hidden></p>
-            </div>
-            <!-- Honeypot: humans leave this empty, bots fill it in. -->
-            <div class="hp" aria-hidden="true">
-              <label for="website">Website</label>
-              <input type="text" id="website" name="_gotcha" tabindex="-1" autocomplete="off">
-            </div>
-            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
-            <div><button type="submit" class="btn btn-primary">Send message</button></div>
-            <p class="form-alt">Prefer email? Write to <a href="mailto:rasel341313@gmail.com">rasel341313@gmail.com</a> directly.</p>
-          </form>
         </div>
       </div>
     </section>
@@ -476,8 +740,15 @@
     </div>
   </footer>
 
-    <script data-goatcounter="https://rasel.goatcounter.com/count"
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Screenshot viewer" hidden>
+    <button type="button" class="lightbox-close" aria-label="Close screenshot viewer">✕ Close</button>
+    <button type="button" class="arrow lb-prev" aria-label="Previous screenshot" hidden><svg aria-hidden="true"><use href="#i-l"/></svg></button>
+    <figure><img class="lightbox-img" src="" alt=""><figcaption class="lightbox-caption"></figcaption></figure>
+    <button type="button" class="arrow lb-next" aria-label="Next screenshot" hidden><svg aria-hidden="true"><use href="#i-r"/></svg></button>
+  </div>
+
+  <script data-goatcounter="https://rasel.goatcounter.com/count"
           async src="https://gc.zgo.at/count.js"></script>
-  <script src="assets/js/main.js?v=7" defer></script>
+  <script src="assets/js/main.js?v=8" defer></script>
 </body>
 </html>

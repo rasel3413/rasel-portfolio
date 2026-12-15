@@ -22,7 +22,7 @@
   <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
   <link rel="preload" href="assets/fonts/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
   <script>try{var __t=localStorage.getItem("theme");if(!__t){__t=window.matchMedia("(prefers-color-scheme: light)").matches?"light":"dark";}document.documentElement.setAttribute("data-theme",__t);}catch(e){document.documentElement.setAttribute("data-theme","dark");}</script>
-  <link rel="stylesheet" href="assets/css/main.css?v=18">
+  <link rel="stylesheet" href="assets/css/main.css?v=20">
 </head>
 <body>
   <header class="site-header">
@@ -47,8 +47,8 @@
       <h1>RestroGreen POS &amp; ERP</h1>
       <dl class="summary-bar">
         <div><dt>Role</dt><dd>Software Engineer — Mobile &amp; Backend</dd></div>
-        <div><dt>Duration</dt><dd><!-- TODO(Rasel): how long did this project run? Please give the start and end dates, or the duration. --></dd></div>
-        <div><dt>Team size</dt><dd><!-- TODO(Rasel): how many people were on the team, and what was your part in it? --></dd></div>
+        <!-- Summary row "Duration" hidden until filled in. --> <!-- TODO(Rasel): how long did this project run? Please give the start and end dates, or the duration. -->
+        <!-- Summary row "Team size" hidden until filled in. --> <!-- TODO(Rasel): how many people were on the team, and what was your part in it? -->
         <div><dt>Stack</dt><dd><ul class="tags"><li>Laravel</li><li>PHP</li><li>MySQL</li><li>Flutter</li><li>Dart</li><li>Firebase</li></ul></dd></div>
         <div><dt>Links</dt><dd><a href="https://play.google.com/store/apps/details?id=com.quicklyservices.restaurants" target="_blank" rel="noopener">Play Store ↗</a> · <a href="mailto:rasel341313@gmail.com">Ask me about it</a></dd></div>
       </dl>
@@ -75,6 +75,7 @@
           <ul>
             <li>Built the <strong>Laravel REST APIs and Business Portal</strong> that the POS, kitchen display, and backoffice apps run on — <strong>554 commits</strong> in ROM_Web, the main codebase.</li>
             <li>Built the <strong>Inventory, Accounting, CRM, and HRM</strong> modules in Laravel/PHP.</li>
+            <li>Built the <strong>Flutter</strong> POS, KDS (kitchen display), Backoffice and Inventory apps, live on Google Play (Backoffice also on the App Store).</li>
             <li>Integrated <strong>Stripe, SSLCommerz, and bank POS terminals (EBL, City Bank)</strong> for card and digital payments.</li>
             <li>Added <strong>Bluetooth LE printing</strong> to the Android POS with the HPRT ESC SDK.</li>
             <li>Fixed <strong>Android 7.0 HTTPS login</strong> with ProviderInstaller and a bundled ISRG Root X1 certificate.</li>
@@ -113,14 +114,10 @@
           <h3>Bluetooth LE printing on the Android POS</h3>
           <p>The Android POS needed to print receipts over Bluetooth LE. I added Bluetooth LE printing with the HPRT ESC SDK, so the POS prints bills over Bluetooth LE.</p>
         </section>
-        <section>
-          <h2>Results</h2>
-          <!-- TODO(Rasel): what were the results of this project? Please share any numbers you can stand behind (users, downloads, feedback) or leave this section out. -->
-        </section>
-        <section>
-          <h2>What I'd do differently</h2>
-          <!-- TODO(Rasel): what would you do differently if you built this project again? -->
-        </section>
+        <!-- Section "Results" hidden until filled in. -->
+        <!-- TODO(Rasel): what were the results of this project? Please share any numbers you can stand behind (users, downloads, feedback) or leave this section out. -->
+        <!-- Section "What I'd do differently" hidden until filled in. -->
+        <!-- TODO(Rasel): what would you do differently if you built this project again? -->
         <section>
           <h2>Screenshots</h2>
       <div class="gallery" role="group" aria-label="Screenshots">
@@ -131,6 +128,38 @@
         <figure class="gallery-item">
           <button type="button" class="gallery-btn" data-full="assets/img/restrogreen-pos-swipe.jpg" aria-label="View screenshot: RestroGreen POS order screen"><picture><source type="image/webp" srcset="assets/img/restrogreen-pos-swipe-480.webp 480w, assets/img/restrogreen-pos-swipe.webp 685w" sizes="(max-width: 640px) 480px, 800px"><img src="assets/img/restrogreen-pos-swipe.jpg" alt="RestroGreen POS order screen" width="685" height="1137" loading="lazy"></picture></button>
           <figcaption>RestroGreen POS order screen</figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <button type="button" class="gallery-btn" data-full="assets/img/apps/pos-1.webp" aria-label="View screenshot: RestroGreen POS store screenshot 1"><img src="assets/img/apps/pos-1.webp" alt="RestroGreen POS store screenshot 1" width="540" height="960" loading="lazy"></button>
+          <figcaption>RestroGreen POS store screenshot 1</figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <button type="button" class="gallery-btn" data-full="assets/img/apps/pos-2.webp" aria-label="View screenshot: RestroGreen POS store screenshot 2"><img src="assets/img/apps/pos-2.webp" alt="RestroGreen POS store screenshot 2" width="540" height="960" loading="lazy"></button>
+          <figcaption>RestroGreen POS store screenshot 2</figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <button type="button" class="gallery-btn" data-full="assets/img/apps/kds-1.webp" aria-label="View screenshot: RestroGreen KDS store screenshot 1"><img src="assets/img/apps/kds-1.webp" alt="RestroGreen KDS store screenshot 1" width="540" height="960" loading="lazy"></button>
+          <figcaption>RestroGreen KDS store screenshot 1</figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <button type="button" class="gallery-btn" data-full="assets/img/apps/kds-2.webp" aria-label="View screenshot: RestroGreen KDS store screenshot 2"><img src="assets/img/apps/kds-2.webp" alt="RestroGreen KDS store screenshot 2" width="540" height="960" loading="lazy"></button>
+          <figcaption>RestroGreen KDS store screenshot 2</figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <button type="button" class="gallery-btn" data-full="assets/img/apps/backoffice-1.webp" aria-label="View screenshot: RestroGreen BackOffice store screenshot 1"><img src="assets/img/apps/backoffice-1.webp" alt="RestroGreen BackOffice store screenshot 1" width="540" height="960" loading="lazy"></button>
+          <figcaption>RestroGreen BackOffice store screenshot 1</figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <button type="button" class="gallery-btn" data-full="assets/img/apps/backoffice-2.webp" aria-label="View screenshot: RestroGreen BackOffice store screenshot 2"><img src="assets/img/apps/backoffice-2.webp" alt="RestroGreen BackOffice store screenshot 2" width="540" height="960" loading="lazy"></button>
+          <figcaption>RestroGreen BackOffice store screenshot 2</figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <button type="button" class="gallery-btn" data-full="assets/img/apps/inventory-1.webp" aria-label="View screenshot: RestroGreen Inventory store screenshot 1"><img src="assets/img/apps/inventory-1.webp" alt="RestroGreen Inventory store screenshot 1" width="540" height="960" loading="lazy"></button>
+          <figcaption>RestroGreen Inventory store screenshot 1</figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <button type="button" class="gallery-btn" data-full="assets/img/apps/inventory-2.webp" aria-label="View screenshot: RestroGreen Inventory store screenshot 2"><img src="assets/img/apps/inventory-2.webp" alt="RestroGreen Inventory store screenshot 2" width="540" height="960" loading="lazy"></button>
+          <figcaption>RestroGreen Inventory store screenshot 2</figcaption>
         </figure>
       </div>
       <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Screenshot viewer" hidden><button type="button" class="lightbox-close" aria-label="Close screenshot viewer">✕ Close</button><img class="lightbox-img" src="" alt=""><p class="lightbox-caption"></p></div>
@@ -154,6 +183,6 @@
   </footer>
     <script data-goatcounter="https://rasel.goatcounter.com/count"
           async src="https://gc.zgo.at/count.js"></script>
-  <script src="assets/js/main.js?v=7" defer></script>
+  <script src="assets/js/main.js?v=8" defer></script>
 </body>
 </html>

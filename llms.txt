@@ -4,11 +4,13 @@
 
 - Location: Savar, Dhaka, Bangladesh (GMT+6)
 - Current role: Software Engineer — Mobile & Backend, Fronture Technologies Ltd. (July 2024 – present)
-- Main skills: PHP, Laravel, MySQL, Flutter, REST APIs. Also Kotlin, Android SDK, Django, Firebase, Bloc.
+- Main skills: PHP, Laravel, MySQL, Flutter, REST APIs. Also FastAPI/Python, Kotlin, Android SDK, Django, Firebase, Bloc/Provider/GetX/Riverpod.
 - Payments and hardware: Stripe, SSLCommerz, bank POS terminals (EBL, City Bank), Bluetooth LE thermal printing.
 - Education: M.Sc. CSE (2024–2025, CGPA 3.50) and B.Sc. CSE (2019–2024, CGPA 3.62), Jahangirnagar University.
 - Research: "Modeling the Sharing and Diffusion of Fake News", IEEE SPICSCON 2024.
 - Competitive programming: Codeforces max rating 1417 (Specialist), 2000+ problems solved, ICPC 2022 Asia Dhaka Regional.
+- Certifications: Claude Code in Action & Claude 101 (Anthropic, Oct 2026); ITEE Fundamental IT Engineer (Bangladesh Computer Council, Apr 2024).
+- Shipped apps: RestroGreen POS, KDS, BackOffice (Android + iOS) and Inventory; OneOffice CRM (Android + iOS, led the project); RetailLife POS (Android) and RetailLife BackOffice (iOS).
 - Contact: rasel341313@gmail.com
 
 ## Portfolio
@@ -19,7 +21,7 @@
 ## Work projects
 
 - [RestroGreen POS & ERP](https://rasel3413.github.io/rasel-portfolio/project-restrogreen.html): Laravel REST APIs and Business Portal for a multi-tenant restaurant ERP used by 500+ restaurants — POS, kitchen display, inventory, accounting, and payments.
-- [OneOffice CRM](https://rasel3413.github.io/rasel-portfolio/project-oneoffice-crm.html): Cross-platform CRM app in Flutter with a Laravel backend — leads, clients, tasks, and invoices. Live on the Play Store and App Store.
+- [OneOffice CRM](https://rasel3413.github.io/rasel-portfolio/project-oneoffice-crm.html): Led the project. Cross-platform CRM app in Flutter with a Laravel backend — leads, clients, tasks, and invoices. Live on the Play Store and App Store.
 - [Supplier Hub](https://rasel3413.github.io/rasel-portfolio/project-supplier-hub.html): B2B supplier marketplace in Laravel — supplier onboarding, ordering, and a shared catalogue.
 
 ## Personal projects
@@ -34,3 +36,5 @@
 - [GitHub](https://github.com/rasel3413)
 - [LinkedIn](https://www.linkedin.com/in/rasel3413/)
 - [IEEE paper](https://ieeexplore.ieee.org/document/10940155)
+- [Codeforces](https://codeforces.com/profile/Rasel_367)
+- [LeetCode](https://leetcode.com/Rasel_28_367/)
