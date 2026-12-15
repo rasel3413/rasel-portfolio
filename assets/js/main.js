@@ -44,21 +44,40 @@
     syncThemeButton();
   }
 
-  /* Typed role line (decorative; the full text is in the HTML for screen readers and no-JS). */
+  window.__fx = true; /* tells the <head> safety timer that the motion layer loaded */
+
+  /* Role line: cycles through phrases with a text-scramble effect.
+     Decorative only — the full sentence is in the HTML for screen readers and no-JS. */
   var typed = $("#typed");
   if (typed && !reduceMotion) {
     var roles = (typed.getAttribute("data-roles") || "").split("|").filter(Boolean);
+    var glyphs = "!<>-_/[]{}=+*^?#01";
+    var ri = 0;
+    var scrambleTo = function (target, done) {
+      var from = typed.textContent, len = Math.max(from.length, target.length), queue = [];
+      for (var i = 0; i < len; i++) {
+        var st = Math.floor(Math.random() * 18), en = st + Math.floor(Math.random() * 18);
+        queue.push({ from: from[i] || "", to: target[i] || "", start: st, end: en, ch: "" });
+      }
+      var frame = 0;
+      (function step() {
+        var out = "", complete = 0;
+        for (var j = 0; j < queue.length; j++) {
+          var q = queue[j];
+          if (frame >= q.end) { complete++; out += q.to; }
+          else if (frame >= q.start) {
+            if (!q.ch || Math.random() < 0.28) q.ch = glyphs[Math.floor(Math.random() * glyphs.length)];
+            out += q.ch;
+          } else out += q.from;
+        }
+        typed.textContent = out;
+        if (complete === queue.length) { done(); } else { frame++; requestAnimationFrame(step); }
+      })();
+    };
     if (roles.length) {
-      var r = 0, c = 0, del = false;
-      var tick = function () {
-        var w = roles[r];
-        typed.textContent = w.slice(0, c);
-        if (!del && c < w.length) { c++; setTimeout(tick, 50); }
-        else if (!del) { del = true; setTimeout(tick, 1800); }
-        else if (c > 0) { c--; setTimeout(tick, 25); }
-        else { del = false; r = (r + 1) % roles.length; setTimeout(tick, 300); }
-      };
-      tick();
+      typed.textContent = roles[0];
+      var loop = function () { ri = (ri + 1) % roles.length; scrambleTo(roles[ri], function () { setTimeout(loop, 2400); }); };
+      setTimeout(loop, 2600);
     }
   }
 
@@ -75,22 +94,103 @@
     })(t0);
   }
 
-  /* Scroll reveal + one-shot effects — skipped under prefers-reduced-motion.
-     The .reveal class is added here, so with JS off nothing is hidden. */
-  if ("IntersectionObserver" in window) {
+  /* Split headings into words so each word can slide up from a mask. */
+  function splitWords(el) {
+    var i = 0;
+    (function walk(node) {
+      Array.prototype.slice.call(node.childNodes).forEach(function (n) {
+        if (n.nodeType === 3) {
+          var frag = document.createDocumentFragment();
+          n.textContent.split(/(\s+)/).forEach(function (part) {
+            if (!part) return;
+            if (/^\s+$/.test(part)) { frag.appendChild(document.createTextNode(part)); return; }
+            var w = document.createElement("span"); w.className = "w";
+            var inner = document.createElement("span"); inner.textContent = part; inner.style.setProperty("--i", i++);
+            w.appendChild(inner); frag.appendChild(w);
+          });
+          n.parentNode.replaceChild(frag, n);
+        } else if (n.nodeType === 1 && !n.classList.contains("sr-only")) { walk(n); }
+      });
+    })(el);
+    el.classList.add("split");
+  }
+
+  /* Reveal on scroll: headings (split words), single elements (.fx) and groups ([data-stagger]).
+     Once an animation has finished the helper classes are removed, so hover effects work normally. */
+  var settle = function (el, ms) {
+    setTimeout(function () {
+      el.removeAttribute("data-stagger");
+      el.classList.remove("fx", "in");
+    }, ms);
+  };
+  if (!reduceMotion && "IntersectionObserver" in window) {
+    $$("main h1, main h2").forEach(splitWords);
+    $$("main .eyebrow, main .lead, .hero .role, .hero .sum, .hero-cta, .socials, .status-badge, .about-photo, .about-grid > div > p, .rating, .cp-main, .arch, .contact-grid").forEach(function (el, k) {
+      if (!el.closest("[data-stagger]")) el.classList.add("fx");
+    });
+    $$(".hero .fx").forEach(function (el, k) { el.style.setProperty("--d", (250 + k * 90) + "ms"); });
+    $$("[data-stagger]").forEach(function (g) { Array.prototype.forEach.call(g.children, function (c, k) { c.style.setProperty("--i", k); }); });
     var io = new IntersectionObserver(function (entries) {
       entries.forEach(function (en) {
         if (!en.isIntersecting) return;
         var el = en.target;
-        el.classList.add("visible");
+        el.classList.add("in");
         $$("[data-count]", el).forEach(countUp);
+        if (el.matches("[data-count]")) countUp(el);
+        if (el.hasAttribute("data-stagger")) settle(el, 900 + el.children.length * 80);
+        else if (el.classList.contains("fx")) settle(el, 1400);
         io.unobserve(el);
       });
-    }, { threshold: 0.12 });
-    $$("main .section, .hero-stats").forEach(function (el) {
-      if (!reduceMotion) el.classList.add("reveal");
-      io.observe(el);
+    }, { threshold: 0.15, rootMargin: "0px 0px -6% 0px" });
+    $$(".split, .fx, [data-stagger], .hero-visual").forEach(function (el) { io.observe(el); });
+  } else {
+    $$("[data-stagger]").forEach(function (g) { g.removeAttribute("data-stagger"); });
+  }
+
+  /* Pointer effects (fine pointers only): card spotlight, hero light + 3D tilt, magnetic buttons. */
+  if (!reduceMotion && window.matchMedia("(pointer: fine)").matches) {
+    document.addEventListener("pointermove", function (e) {
+      var card = e.target.closest && e.target.closest(".glass, .card");
+      if (card) {
+        var r = card.getBoundingClientRect();
+        card.style.setProperty("--mx", (e.clientX - r.left) + "px");
+        card.style.setProperty("--my", (e.clientY - r.top) + "px");
+      }
+    }, { passive: true });
+
+    var hero = $(".hero"), visual = $(".hero-visual");
+    if (hero && visual) {
+      hero.addEventListener("pointermove", function (e) {
+        var r = hero.getBoundingClientRect();
+        var x = (e.clientX - r.left) / r.width, y = (e.clientY - r.top) / r.height;
+        hero.style.setProperty("--hx", (x * 100) + "%");
+        hero.style.setProperty("--hy", (y * 100) + "%");
+        visual.style.transform = "perspective(1100px) rotateY(" + ((x - 0.5) * 10).toFixed(2) + "deg) rotateX(" + ((0.5 - y) * 8).toFixed(2) + "deg)";
+      });
+      hero.addEventListener("pointerleave", function () { visual.style.transform = ""; });
+    }
+
+    $$(".btn-primary, .socials a").forEach(function (b) {
+      b.addEventListener("pointermove", function (e) {
+        var r = b.getBoundingClientRect();
+        var dx = e.clientX - (r.left + r.width / 2), dy = e.clientY - (r.top + r.height / 2);
+        b.style.transform = "translate(" + (dx * 0.22).toFixed(1) + "px," + (dy * 0.3).toFixed(1) + "px)";
+      });
+      b.addEventListener("pointerleave", function () { b.style.transform = ""; });
     });
+  }
+
+  /* Scroll progress line */
+  var bar = $(".progress");
+  if (bar) {
+    var ticking = false;
+    var upd = function () {
+      var h = document.documentElement.scrollHeight - window.innerHeight;
+      bar.style.transform = "scaleX(" + (h > 0 ? Math.min(window.scrollY / h, 1) : 0) + ")";
+      ticking = false;
+    };
+    window.addEventListener("scroll", function () { if (!ticking) { ticking = true; requestAnimationFrame(upd); } }, { passive: true });
+    upd();
   }
 
   /* Rings and rating bar start empty only when JS can fill them. */
@@ -103,15 +203,15 @@
       if (es[0].isIntersecting) { fg.style.strokeDashoffset = target; o.disconnect(); }
     }, { threshold: 0.4 }).observe(ring);
   });
-  var bar = $(".bar i[data-width]");
-  if (bar) {
-    var w = bar.getAttribute("data-width");
-    if (reduceMotion || !("IntersectionObserver" in window)) { bar.style.width = w; }
+  var cfBar = $(".bar i[data-width]");
+  if (cfBar) {
+    var w = cfBar.getAttribute("data-width");
+    if (reduceMotion || !("IntersectionObserver" in window)) { cfBar.style.width = w; }
     else {
-      bar.style.width = "0";
+      cfBar.style.width = "0";
       new IntersectionObserver(function (es, o) {
-        if (es[0].isIntersecting) { bar.style.width = w; o.disconnect(); }
-      }, { threshold: 0.4 }).observe(bar);
+        if (es[0].isIntersecting) { cfBar.style.width = w; o.disconnect(); }
+      }, { threshold: 0.4 }).observe(cfBar);
     }
   }
 
